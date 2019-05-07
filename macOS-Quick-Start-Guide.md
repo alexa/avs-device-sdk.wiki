@@ -35,19 +35,19 @@ To install Homebrew:
     brew update
     ```
 
-4. Set up your build environment. Create a **my_project** folder, and these subfolders: **build**, **source**, **third-party**, **application-necessities** > **sound-files**.
+4. Set up your build environment. Create a **my_project** folder, and these subfolders: **build**, **source**, **third-party**, **application-necessities** > **sound-files**. Note: The following examples use /Users/username as the SDK installation location, however, you can install the SDK on the location of your choice, such as ~.
 
     ```shell
-    cd ~/
+    cd /Users/username/
     mkdir my_project
 
-    cd {my_project}
+    cd my_project
     mkdir build source third-party application-necessities
 
     cd application-necessities
     mkdir sound-files
 
-    cd ~/{my_project}
+    cd /Users/username/my_project
     ```
 
 5. Install [curl-openssl](https://formulae.brew.sh/formula/curl-openssl), which is required to connect to AVS:
@@ -71,7 +71,7 @@ To install Homebrew:
 7. Install and configure PortAudio. Portaudio is required to stream microphone input/output data.
 
      ```shell
-     cd ~/my_project/third-party
+     cd /Users/username/my_project/third-party
      wget -c http://www.portaudio.com/archives/pa_stable_v190600_20161030.tgz
      tar xf pa_stable_v190600_20161030.tgz
 
@@ -88,10 +88,16 @@ To install Homebrew:
      make
      ```
 
-8. Clone the SDK into the **~/my_project/source** folder:  
+8. Export the openssl package configuration path:
+
+```
+export PKG_CONFIG_PATH="/usr/local/opt/libffi/lib/pkgconfig:/usr/local/Cellar/openssl/1.0.2r/lib/pkgconfig:$PKG_CONFIG_PATH”
+```
+
+9. Clone the SDK into the **/Users/username/my_project/source** folder:  
 
     ```shell
-    cd ~/{my_project}/source
+    cd /Users/username/my_project/source
     git clone git://github.com/alexa/avs-device-sdk.git
     ```
 
@@ -99,18 +105,18 @@ To install Homebrew:
 
 1. Use the [CMake](https://cmake.org/) parameters in this section to customize how the SDK builds. To get debug logs from the sample app, include the `-DCMAKE_BUILD_TYPE=DEBUG` option. For more information, see [Debug builds](https://github.com/alexa/avs-device-sdk/wiki/cmake-options#debug-builds).
 
-In this example it is declared that gstreamer is enabled, and provides the path to PortAudio, and also enables debug logging (which is optional):
+This example declares that GStreamer is enabled, specifies the path to PortAudio, and enables debug logging (which is optional):
 
 ```shell
-cd ~/my_project/build
+cd /Users/username/my_project/build
 
-cmake ~/{my_project}/source/avs-device-sdk \
+cmake /Users/username/my_project/source/avs-device-sdk \
 -DGSTREAMER_MEDIA_PLAYER=ON \
 -DCURL_LIBRARY=/usr/local/opt/curl-openssl/lib/libcurl.dylib \
 -DCURL_INCLUDE_DIR=/usr/local/opt/curl-openssl/include \
 -DPORTAUDIO=ON \
--DPORTAUDIO_LIB_PATH=/~/{my_project}/third-party/portaudio/lib/.libs/libportaudio.a \
--DPORTAUDIO_INCLUDE_DIR=/~/{my_project}/third-party/portaudio/include \
+-DPORTAUDIO_LIB_PATH=/Users/username/my_project/third-party/portaudio/lib/.libs/libportaudio.a \
+-DPORTAUDIO_INCLUDE_DIR=/Users/username/my_project/third-party/portaudio/include \
 -DCMAKE_BUILD_TYPE=DEBUG
 
 make
