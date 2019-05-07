@@ -35,13 +35,11 @@ To install Homebrew:
     brew update
     ```
 
-4. Set up your build environment. Create a **my_project** folder, and these subfolders: **build**, **source**, **third-party**, **application-necessities** > **sound-files**. 
-
-Note: The following examples use /Users/username as the SDK installation location; be sure to replace /Users/username with your explicit path.
+4. Set up your build environment. Create a **my_project** folder, and these subfolders: **build**, **source**, **third-party**, **application-necessities** > **sound-files**. **Note**: The following examples use /Users/username as the SDK installation location; be sure to replace /Users/username with your explicit path.
 
     ```shell
     cd /Users/username/
-    mkdir my_project
+    my_project
 
     cd my_project
     mkdir build source third-party application-necessities
