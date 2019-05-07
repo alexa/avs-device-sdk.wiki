@@ -104,13 +104,13 @@ In this example it is declared that gstreamer is enabled, and provides the path 
 ```shell
 cd ~/my_project/build
 
-cmake /~/{my_project}/source/avs-device-sdk \
+cmake ~/{my_project}/source/avs-device-sdk \
 -DGSTREAMER_MEDIA_PLAYER=ON \
 -DCURL_LIBRARY=/usr/local/opt/curl-openssl/lib/libcurl.dylib \
 -DCURL_INCLUDE_DIR=/usr/local/opt/curl-openssl/include \
 -DPORTAUDIO=ON \
 -DPORTAUDIO_LIB_PATH=/~/{my_project}/third-party/portaudio/lib/.libs/libportaudio.a \
--DPORTAUDIO_INCLUDE_DIR=/~/{my_project}/third-party/portaudio/include
+-DPORTAUDIO_INCLUDE_DIR=/~/{my_project}/third-party/portaudio/include \
 -DCMAKE_BUILD_TYPE=DEBUG
 
 make
