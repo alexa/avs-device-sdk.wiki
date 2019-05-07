@@ -55,7 +55,7 @@ Note: The following examples use /Users/username as the SDK installation locatio
 5. Install [curl-openssl](https://formulae.brew.sh/formula/curl-openssl), which is required to connect to AVS:
 
      ```shell
-     cd ~
+     cd /Users/username/
      brew install curl-openssl
      echo export PATH="/usr/local/opt/curl-openssl/bin:$PATH" >> ~/.bash_profile
      ```
@@ -63,7 +63,7 @@ Note: The following examples use /Users/username as the SDK installation locatio
 6. Install the core [SDK dependencies](https://github.com/alexa/avs-device-sdk/wiki/Dependencies):
 
      ```shell
-     cd ~
+     cd /Users/username/
      brew install gstreamer gst-plugins-base gst-plugins-good gst-plugins-bad gst-libav sqlite3 repo cmake clang-format doxygen wget git
      ```  
 
