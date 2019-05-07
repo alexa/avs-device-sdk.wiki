@@ -69,8 +69,13 @@ Note: The following examples use /Users/username as the SDK installation locatio
 
      **IMPORTANT**: Make sure that command ran successfully, and that no errors were thrown. If for any reason the install command fails, run brew install for each dependency individually.  
 
+7. Export the openssl package configuration path:
 
-7. Install and configure PortAudio. Portaudio is required to stream microphone input/output data.
+```
+export PKG_CONFIG_PATH="/usr/local/opt/libffi/lib/pkgconfig:/usr/local/Cellar/openssl/1.0.2r/lib/pkgconfig:$PKG_CONFIG_PATH”
+```
+
+8. Install and configure PortAudio. Portaudio is required to stream microphone input/output data.
 
      ```shell
      cd /Users/username/my_project/third-party
@@ -89,12 +94,6 @@ Note: The following examples use /Users/username as the SDK installation locatio
 
      make
      ```
-
-8. Export the openssl package configuration path:
-
-```
-export PKG_CONFIG_PATH="/usr/local/opt/libffi/lib/pkgconfig:/usr/local/Cellar/openssl/1.0.2r/lib/pkgconfig:$PKG_CONFIG_PATH”
-```
 
 9. Clone the SDK into the **/Users/username/my_project/source** folder:  
 
