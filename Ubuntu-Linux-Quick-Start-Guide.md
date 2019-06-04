@@ -3,7 +3,7 @@ These instructions will get you up and running on a machine running **Ubuntu Lin
 ## Prerequisites  
 
 * Ubuntu Linux 16.04 LTS  
-* Hardware audio input/output (microphone and speakers or headphones)
+* Audio input/output hardware (microphone + speakers or headphones)
 
 ## Get started
 
