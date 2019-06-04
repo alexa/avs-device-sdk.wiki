@@ -128,7 +128,7 @@ You must [register an AVS Product and Create a Security Profile](https://github.
 
 **Note**: The product must be enabled for [code-based linking](https://developer.amazon.com/docs/alexa-voice-service/code-based-linking-other-platforms.html#step1).
 
-### Set up the configuration file
+### 1. Set up the configuration file
 
 You'll modify the **AlexaClientSDKConfig.json** configuration file, which comes with the SDK, to authorize the app with the Alexa cloud using [Login with Amazon (LWA)](https://login.amazon.com/). The following dependencies are used during this process:
 
