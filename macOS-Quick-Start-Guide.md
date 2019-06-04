@@ -111,7 +111,7 @@ xcode-select --version
 2. Now, you can build the sample app from your build folder by running this command:
 
     ```shell
-     make SampleApp -j2
+     make SampleApp
      ```
 
     **Note**: If you want to generate a full build, including unit and integration tests, run `make` instead of `make SampleApp`. You can use the arguments `-j3` or `j4` to run processes in parallel during make.
@@ -128,17 +128,17 @@ You must [register an AVS Product and Create a Security Profile](https://github.
 
 **Note**: The product must be enabled for [code-based linking](https://developer.amazon.com/docs/alexa-voice-service/code-based-linking-other-platforms.html#step1).
 
-### 1. Set up the configuration file
+### Set up the configuration file
 
 You'll modify the **AlexaClientSDKConfig.json** configuration file, which comes with the SDK, to authorize the app with the Alexa cloud using [Login with Amazon (LWA)](https://login.amazon.com/). The following dependencies are used during this process:
 
 #### Dependencies
 
-| Name | Location | Description |
+| Name | Description | Location |
 | :----| :-----------| :--------|
-| **AlexaClientSDKConfig.json** | Comes with the SDK: **avs-device-sdk/Integration/AlexaClientSDKConfig.json** | The configuration file that you'll use to authorize the sample app with the Alexa cloud. |
-| **genConfig.sh** | Comes with the SDK: **avs-device-sdk/tools/Install/genConfig.sh** | The configuration file generator |
-| **config.json** |  Your download location. | Downloaded when you [created a security profile](https://github.com/alexa/avs-device-sdk/wiki/Create-Security-Profile#create-a-security-profile) during the product registration process. |
+| **AlexaClientSDKConfig.json** | The configuration file that you'll use to authorize the sample app with the Alexa cloud. | Comes with the SDK: **avs-device-sdk/Integration/AlexaClientSDKConfig.json** |
+| **genConfig.sh** | The configuration file generator. | Comes with the SDK: **avs-device-sdk/tools/Install/genConfig.sh** |
+| **config.json** |  Downloaded when you [created a security profile](https://github.com/alexa/avs-device-sdk/wiki/Create-Security-Profile#create-a-security-profile) during the product registration process. | Your download location. |
 
 1. First, move the **config.json** file into the **avs-device-sdk/tools/Install** directory:
 
@@ -146,7 +146,7 @@ You'll modify the **AlexaClientSDKConfig.json** configuration file, which comes 
     mv /Users/username/Downloads/config.json /Users/username/my_project/source/avs-device-sdk/tools/Install
     ```
 
-2. Next, create a **db_path** directory; this is the dynamic database used by **AlexaClientSDKConfig.json**:
+2. Next, create a database directory; this is the dynamic database used by **AlexaClientSDKConfig.json**:
 
     ```sh
     mkdir Users/username/my_project/build/Integration/database
