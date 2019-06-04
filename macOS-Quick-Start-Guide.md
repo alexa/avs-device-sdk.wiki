@@ -1,56 +1,54 @@
 
-This guide provides step-by-step instructions to set up the Alexa Voice Service (AVS) Device SDK on macOS. When finished, you'll have a working sample app to test interactions with Alexa.   
+This step-by-step guide will walk you through the process of installing, building, authorizing, and using the Alexa Voice Service (AVS) Device SDK for C++ on macOS. When finished, you'll have a sample app to test interactions with Alexa.
 
-**WARNING**: This guide doesn't include instructions to enable wake word.
+**Important**: This guide doesn't include instructions to enable wake word.
 
 ## Prerequisites
 
 **Software**
 
-| Tool | Minimum Version    |
-| :------------- | :------------- |
-| [Python](https://cmake.org/download/) | 2.7.x |
-| [Xcode](https://itunes.apple.com/us/app/xcode/id497799835?mt=12) | - |
-| [Homebrew](https://raw.githubusercontent.com/Homebrew/install/master/install) | - |
+* [Python](https://cmake.org/download/) (minimum version 2.7.x)
+* [Homebrew](https://raw.githubusercontent.com/Homebrew/install/master/install)
+* [XCode command line tools](https://developer.apple.com/xcode/resources/)
 
-To install Homebrew:
+Confirm that Python 2.7.x, Homebrew, and the Xcode command line tools are installed:
 
-```shell
-  /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```sh
+python -V
+brew --version
+xcode-select --version
 ```
 
 ## Get started
 
-1. [Register an AVS Product and Create a Security Profile](https://github.com/alexa/avs-device-sdk/wiki/Create-Security-Profile), if you haven't already. It must be enabled for [Code-Based Linking](https://developer.amazon.com/docs/alexa-voice-service/code-based-linking-other-platforms.html#step1).
-
-2. Make sure that Python 2.7.x is installed on your system:
-
-    ```sh
-    python -V
-    ```
-
-3. Update Homebrew:
+1. Make sure that you have the latest version of Homebrew:
 
     ```sh
     brew update
     ```
 
-4. Set up your build environment. Create a **my_project** folder, and these subfolders: **build**, **source**, **third-party**, **application-necessities** > **sound-files**. **Note**: The following examples use /Users/username as the SDK installation location; be sure to replace /Users/username with your explicit path.
+2. Set up the SDK build environment.
 
-    ```shell
+    Create a **my_project** folder, and these subfolders:
+    - **build**
+    - **source**
+    - **third-party**
+    - **application-necessities** > **sound-files**
+
+    **Note**: The following examples designate **/Users/username** as the SDK installation location; be sure to replace all instances of **/Users/username** in this guide with your explicit path.
+
+    ```sh
     cd /Users/username/
-    my_project
+    mkdir my_project
 
     cd my_project
     mkdir build source third-party application-necessities
 
     cd application-necessities
     mkdir sound-files
-
-    cd /Users/username/my_project
     ```
 
-5. Install [curl-openssl](https://formulae.brew.sh/formula/curl-openssl), which is required to connect to AVS:
+3. Install [curl-openssl](https://formulae.brew.sh/formula/curl-openssl), which is required to connect to AVS via HTTP:
 
      ```shell
      cd /Users/username/
@@ -58,84 +56,215 @@ To install Homebrew:
      echo export PATH="/usr/local/opt/curl-openssl/bin:$PATH" >> ~/.bash_profile
      ```
 
-6. Install the core [SDK dependencies](https://github.com/alexa/avs-device-sdk/wiki/Dependencies):
-
-     ```shell
+4. Install the SDK dependencies:
+     ```sh
      cd /Users/username/
      brew install gstreamer gst-plugins-base gst-plugins-good gst-plugins-bad gst-libav sqlite3 repo cmake clang-format doxygen wget git
-     ```  
-
-     **IMPORTANT**: Make sure that command ran successfully, and that no errors were thrown. If for any reason the install command fails, run brew install for each dependency individually.  
-
-7. Export the openssl package configuration path:
-
-```
-export PKG_CONFIG_PATH="/usr/local/opt/libffi/lib/pkgconfig:/usr/local/Cellar/openssl/1.0.2r/lib/pkgconfig:$PKG_CONFIG_PATH”
-```
-
-8. Install and configure PortAudio. Portaudio is required to stream microphone input/output data.
-
-     ```shell
-     cd /Users/username/my_project/third-party
-     wget -c http://www.portaudio.com/archives/pa_stable_v190600_20161030.tgz
-     tar xf pa_stable_v190600_20161030.tgz
-
-     cd portaudio
-     ./configure
-
-     make
-     ```  
-
-     **IMPORTANT**: If you see `"error: cannot find 10.5 to 10.12 SDK"`, then run:
-     ```shell
-     ./configure --disable-mac-universal
-
-     make
      ```
 
-9. Clone the SDK into the **/Users/username/my_project/source** folder:  
+     Make sure that no errors occurred during the dependency installation; if any of the installations fail, run `brew install` individually.
+
+5. Clone the SDK into the **/Users/username/my_project/source** folder:  
 
     ```shell
     cd /Users/username/my_project/source
     git clone git://github.com/alexa/avs-device-sdk.git
     ```
 
-## Build the SDK
+6. Install and configure [PortAudio](http://www.portaudio.com/) (a required audio input/output library), and then `make` your build.
 
-1. Use the [CMake](https://cmake.org/) parameters in this section to customize how the SDK builds. To get debug logs from the sample app, include the `-DCMAKE_BUILD_TYPE=DEBUG` option. For more information, see [Debug builds](https://github.com/alexa/avs-device-sdk/wiki/cmake-options#debug-builds).
+     ```shell
+     cd ../third-party
+     wget -c http://www.portaudio.com/archives/pa_stable_v190600_20161030.tgz
+     tar xf pa_stable_v190600_20161030.tgz
 
-This example declares that GStreamer is enabled, specifies the path to PortAudio, and enables debug logging (which is optional):
+     cd portaudio
+     ./configure --disable-mac-universal
+     make
+     ```
 
-```shell
-cd /Users/username/my_project/build
+7. Set the [libffi](http://sourceware.org/libffi/) package configuration path:
 
-cmake /Users/username/my_project/source/avs-device-sdk \
--DGSTREAMER_MEDIA_PLAYER=ON \
--DCURL_LIBRARY=/usr/local/opt/curl-openssl/lib/libcurl.dylib \
--DCURL_INCLUDE_DIR=/usr/local/opt/curl-openssl/include \
--DPORTAUDIO=ON \
--DPORTAUDIO_LIB_PATH=/Users/username/my_project/third-party/portaudio/lib/.libs/libportaudio.a \
--DPORTAUDIO_INCLUDE_DIR=/Users/username/my_project/third-party/portaudio/include \
--DCMAKE_BUILD_TYPE=DEBUG
+    ```
+    export PKG_CONFIG_PATH="/usr/local/opt/libffi/lib/pkgconfig:/usr/local/Cellar/openssl/1.0.2r/lib/pkgconfig:$PKG_CONFIG_PATH"
+    ```
 
-make
-```
+## Build the sample app
 
-2. Now, you can build the SDK by running this command:
+1. You can use [CMake](https://cmake.org/) parameters to customize the sample app. For example, to get debug logs from the sample app, include the `-DCMAKE_BUILD_TYPE=DEBUG` option.
 
-```shell
- make SampleApp -j2
- ```
+    In this example, it enables [GStreamer](https://gstreamer.freedesktop.org/) and [PortAudio](http://www.portaudio.com/), specifies the curl-openssl library location, and enables debug logging:
 
-**Note**: You can use `-j3` or `j4` to run processes in parallel during make.
+    ```shell
+    cd /Users/username/my_project/build
 
-   If you want to build the full SDK, including unit and integration tests, run `make` instead of `make SampleApp`.
+    cmake /Users/username/my_project/source/avs-device-sdk \
+    -DGSTREAMER_MEDIA_PLAYER=ON \
+    -DCURL_LIBRARY=/usr/local/opt/curl-openssl/lib/libcurl.dylib \
+    -DCURL_INCLUDE_DIR=/usr/local/opt/curl-openssl/include \
+    -DPORTAUDIO=ON \
+    -DPORTAUDIO_LIB_PATH=/Users/username/my_project/third-party/portaudio/lib/.libs/libportaudio.a \
+    -DPORTAUDIO_INCLUDE_DIR=/Users/username/my_project/third-party/portaudio/include \
+    -DCMAKE_BUILD_TYPE=DEBUG
+    ```
+
+2. Now, you can build the sample app from your build folder by running this command:
+
+    ```shell
+     make SampleApp -j2
+     ```
+
+    **Note**: If you want to generate a full build, including unit and integration tests, run `make` instead of `make SampleApp`. You can use the arguments `-j3` or `j4` to run processes in parallel during make.
+
+    **After you finish building the sample app, you'll need to authorize it, see the next step.**
 
 ## Authorization
 
-After you have built the SDK, you'll need to configure and authorize it to access AVS using Login with Amazon (LWA). To do this, follow [these authorization instructions](https://github.com/alexa/avs-device-sdk/wiki/Authorization#macOS,-Ubuntu-Linux-16.04-LTS,-and-Raspberry-Pi).
+Before you can use the Device SDK sample app, you'll need to authorize it with the Alexa cloud in order to leverage the full range of Alexa capabilities and features available to the sample app.
 
-## Set up launch shortcut
+### Prerequisites
+
+You must [register an AVS Product and Create a Security Profile](https://github.com/alexa/avs-device-sdk/wiki/Create-Security-Profile), if you haven't already.
+
+**Note**: The product must be enabled for [code-based linking](https://developer.amazon.com/docs/alexa-voice-service/code-based-linking-other-platforms.html#step1).
+
+### Set up the configuration file
+
+You'll modify the **AlexaClientSDKConfig.json** configuration file, which comes with the SDK, to authorize the app with the Alexa cloud using [Login with Amazon (LWA)](https://login.amazon.com/). The following dependencies are used during this process:
+
+#### Dependencies
+
+| Name | Location | Description |
+| :----| :-----------| :--------|
+| **AlexaClientSDKConfig.json** | Comes with the SDK: **avs-device-sdk/Integration/AlexaClientSDKConfig.json** | The configuration file that you'll use to authorize the sample app with the Alexa cloud. |
+| **genConfig.sh** | Comes with the SDK: **avs-device-sdk/tools/Install/genConfig.sh** | The configuration file generator |
+| **config.json** |  Your download location. | Downloaded when you [created a security profile](https://github.com/alexa/avs-device-sdk/wiki/Create-Security-Profile#create-a-security-profile) during the product registration process. |
+
+1. First, move the **config.json** file into the **avs-device-sdk/tools/Install** directory:
+
+    ```sh
+    mv /Users/username/Downloads/config.json /Users/username/my_project/source/avs-device-sdk/tools/Install
+    ```
+
+2. Next, create a **db_path** directory; this is the dynamic database used by **AlexaClientSDKConfig.json**:
+
+    ```sh
+    mkdir Users/username/my_project/build/Integration/database
+    ```
+
+3. Now, run `genConfig.sh`  from the **Users/username/my_project/source/avs-device-sdk/tools/Install** directory, with these arguments:
+
+    **Arguments**:
+
+    1. **config.json** - Downloaded when you [created a security profile](https://github.com/alexa/avs-device-sdk/wiki/Create-Security-Profile#create-a-security-profile) during the product registration process.
+    2. **device_serial_number** - the device serial number can be any unique alpha-numeric string (up to 64 characters). You should use the device serial number to identify your product or application instance. Many developers choose to use a product's SKU for this value.
+    3. **db_path** - The *directory* where the dynamic database used by **AlexaClientSDKConfig.json** is stored, such as: **Users/username/my_project/build/Integration/database**.
+    4. **SDK source directory** - Path to the avs-device-sdk source code, such as: **Users/username/my_project/source/avs-device-sdk**
+    5. **AlexaClientSDKConfig.json location** - Path to the AlexaClientSDKConfig.json file, such as: **Users/username/my_project/build/Integration/AlexaClientSDKConfig.json**.
+
+    For example:
+
+    ```sh
+    cd Users/username/my_project/source/avs-device-sdk/tools/Install
+
+    bash genConfig.sh config.json device_serial_number \
+    /Users/username/my_project/build/Integration/database \
+    /Users/username/my_project/source/avs-device-sdk \
+    /Users/username/my_project/build/Integration/AlexaClientSDKConfig.json
+    ```
+
+    **IMPORTANT**: Create a backup of your `AlexaClientSDKConfig.json` file. Subsequent builds will reset the contents of this file.
+
+### 2. Finish authorization
+
+1. Navigate to your **build** folder, and initialize the SampleApp:
+
+    ```shell
+    cd Users/username/my_project/build
+    ./SampleApp/src/SampleApp ./Integration/AlexaClientSDKConfig.json
+    ```
+
+2. Wait for the sample app to display a message like this:
+```shell
+##################################
+#       NOT YET AUTHORIZED       #
+##################################
+################################################################################################
+#       To authorize, browse to: 'https://amazon.com/us/code' and enter the code: {XXXX}       #
+################################################################################################
+```
+3. Use a browser to navigate to the URL specified in the message from the sample app.
+4. If requested to do so, authenticate using your Amazon user credentials.
+5. Enter the code specified in the message from sample app.
+6. Select “Allow”.
+7. Wait for the sample app to report that it is authorized, and that Alexa is idle.  It will look something like this:
+```shell
+###########################
+#       Authorized!       #
+###########################
+########################################
+#       Alexa is currently idle!       #
+########################################
+```
+8. You are now ready to use the sample app! The next time you start the sample app, you won't need to go through the authorization process.
+
+A couple more details:
+
+* If you exit out of sample app via the `k` command, the `CBLAuthDelegate` database will be cleared and you will need to reauthorize your client.
+* If you want to move this authorization to another sample app installation, you need to copy the **deviceInfo** object within `AlexaClientSDKConfig.json` to the new installation. You will also need to copy the file `"Users/username/my_project/application-necessities/cblAuthDelegate.db"` to the new installation, and update **AlexaClientSDKConfig.json** in the new installation so that the **cblAuthDelegate's databaseFilePath** property points to it.
+
+## Use the sample app
+
+Now that you have a working sample app, try an interaction with Alexa.
+
+If you have quit the sample app, start it again:
+
+```
+    ./SampleApp/src/SampleApp ./Integration/AlexaClientSDKConfig.json DEBUG9
+```
+
+### Interact with Alexa using tap-to-talk
+
+Press *T+Enter*, and ask Alexa something.
+
+For example:
+
+**User taps-to-talk** (*T+Enter*): "Alexa, what's the weather like?"
+
+**Alexa**: "Right now in Portland, it's 71 degrees with sun..."
+
+### Additional options
+
+**Interaction options**
+
+| Action | Command     |
+| :------------- | :------------- |
+| Tap to talk       | t+Enter, followed by your query  (no need to say "Alexa...").       |
+| Hold to talk       | h+Enter, followed by your query (no need to say "Alexa...").       |
+| Simulate button release      | h+Enter       |
+| Stop an interaction      | s+Enter     |
+
+**Playback controls**
+
+| Action | Command     |
+| :------------- | :------------- |
+| Play      | 1      |
+| Pause      | 2     |
+| Next      | 3    |
+| Previous      | 4   |                                       
+
+**Settings**
+
+| Action | Command     |
+| :------------- | :------------- |
+| View available settings       | c+Enter      |
+| Adjust speaker settings       | p+Enter       |
+| Report firmware version      | f+Enter       |
+| Help screen       | i+Enter      |
+| Reset device      | k+Enter; this will erase any data stored on the device, and you will have to re-register it. This will also exit the application.       |
+| Quit      | q+Enter       |
+
+## Set up shortcuts
 
 You can designate aliases to launch the sample app. To do this:
 
