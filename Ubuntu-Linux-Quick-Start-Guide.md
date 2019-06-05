@@ -20,10 +20,8 @@ These instructions will get you up and running on a machine running **Ubuntu Lin
     - **third-party**
     - **application-necessities** > **sound-files**
 
-    **Note**: The following examples designate **~/** as the SDK installation location; be sure to replace all instances of **~/** in this guide with your explicit path.
-
     ```sh
-    cd ~/
+    cd $HOME
     mkdir my_project
 
     cd my_project
@@ -36,6 +34,7 @@ These instructions will get you up and running on a machine running **Ubuntu Lin
 3. Install the core [SDK dependencies](https://github.com/alexa/avs-device-sdk/wiki/Dependencies):
 
     ```shell
+    cd $HOME
     sudo apt-get install -y git gcc cmake openssl clang-format libgstreamer1.0-dev \
     libgstreamer-plugins-base1.0-dev gstreamer1.0-plugins-good \
     libgstreamer-plugins-good1.0-dev libgstreamer-plugins-bad1.0-dev \
@@ -60,7 +59,7 @@ These instructions will get you up and running on a machine running **Ubuntu Lin
     If they aren't installed, you'll need to manually install them:
 
     ```shell
-    cd ~/my_project/third-party
+    cd $HOME/my_project/third-party
     wget http://curl.haxx.se/download/curl-7.54.0.tar.bz2
     tar -xvjf curl-7.54.0.tar.bz2
 
@@ -100,7 +99,7 @@ These instructions will get you up and running on a machine running **Ubuntu Lin
 5. Clone the SDK into the **~/my_project/source** folder:  
 
     ```shell
-    cd ~/my_project/source
+    cd $HOME/my_project/source
     git clone git://github.com/alexa/avs-device-sdk.git
     ```
 6. Install and configure [PortAudio](http://www.portaudio.com/) (a required audio input/output library), and then `make` your build.
@@ -121,17 +120,17 @@ These instructions will get you up and running on a machine running **Ubuntu Lin
     In this example, it enables [GStreamer](https://gstreamer.freedesktop.org/) and [PortAudio](http://www.portaudio.com/), specifies the curl-openssl library location, and enables debug logging:
 
     ```shell
-    cd ~/my_project/build
+    cd $HOME/my_project/build
 
-    cmake ~/{my_project}/source/avs-device-sdk \
+    cmake $HOME/my_project/source/avs-device-sdk \
     -DGSTREAMER_MEDIA_PLAYER=ON \
     -DPORTAUDIO=ON \
-    -DPORTAUDIO_LIB_PATH=~/my_project/third-party/portaudio/lib/.libs/libportaudio.a \
-    -DPORTAUDIO_INCLUDE_DIR=~/my_project/third-party/portaudio/include
+    -DPORTAUDIO_LIB_PATH=$HOME/my_project/third-party/portaudio/lib/.libs/libportaudio.a \
+    -DPORTAUDIO_INCLUDE_DIR=$HOME/my_project/third-party/portaudio/include
     -DCMAKE_BUILD_TYPE=DEBUG
     ```
 
-2. Finish building the SDK:
+2. Finish building the SDK from your **build** directory:
 
     ```shell
      make SampleApp -j2
@@ -151,6 +150,7 @@ To enable Bluetooth on Linux, follow these steps:
 * PulseAudio
 * PulseAudio bluetooth modules:
 ```
+cd $HOME
 sudo apt-get install pulseaudio-module-bluetooth
 ```
 
@@ -202,16 +202,16 @@ You must [register an AVS Product and Create a Security Profile](https://github.
 1. First, move the **config.json** file into the **avs-device-sdk/tools/Install** directory:
 
     ```sh
-    mv ~/Downloads/config.json ~/my_project/source/avs-device-sdk/tools/Install
+    mv $HOME/Downloads/config.json $HOME/my_project/source/avs-device-sdk/tools/Install
     ```
 
 2. Next, create a database directory; this is the dynamic database used by **AlexaClientSDKConfig.json**:
 
     ```sh
-    mkdir ~/my_project/build/Integration/database
+    mkdir $HOME/my_project/build/Integration/database
     ```
 
-3. Now, run `genConfig.sh`  from the **~/my_project/source/avs-device-sdk/tools/Install** directory, with these arguments:
+3. Now, run `genConfig.sh`  from the **$HOME/my_project/source/avs-device-sdk/tools/Install** directory, with these arguments:
 
     **Arguments**:
 
@@ -224,12 +224,12 @@ You must [register an AVS Product and Create a Security Profile](https://github.
     For example:
 
     ```sh
-    cd ~/my_project/source/avs-device-sdk/tools/Install
+    cd $HOME/my_project/source/avs-device-sdk/tools/Install
 
     bash genConfig.sh config.json device_serial_number \
-    ~/my_project/build/Integration/database \
-    ~/my_project/source/avs-device-sdk \
-    ~/my_project/build/Integration/AlexaClientSDKConfig.json
+    $HOME/my_project/build/Integration/database \
+    $HOME/my_project/source/avs-device-sdk \
+    $HOME/my_project/build/Integration/AlexaClientSDKConfig.json
     ```
 
     **IMPORTANT**: Create a backup of your `AlexaClientSDKConfig.json` file. Subsequent builds will reset the contents of this file.
@@ -239,7 +239,7 @@ You must [register an AVS Product and Create a Security Profile](https://github.
 1. Navigate to your **build** folder, and initialize the SampleApp:
 
     ```shell
-    cd ~/my_project/build
+    cd $HOME/my_project/build
     ./SampleApp/src/SampleApp ./Integration/AlexaClientSDKConfig.json
     ```
 
@@ -270,7 +270,7 @@ You must [register an AVS Product and Create a Security Profile](https://github.
 A couple more details:
 
 * If you exit out of sample app via the `k` command, the `CBLAuthDelegate` database will be cleared and you will need to reauthorize your client.
-* If you want to move this authorization to another sample app installation, you need to copy the **deviceInfo** object within `AlexaClientSDKConfig.json` to the new installation. You will also need to copy the file `"~/my_project/application-necessities/cblAuthDelegate.db"` to the new installation, and update **AlexaClientSDKConfig.json** in the new installation so that the **cblAuthDelegate's databaseFilePath** property points to it.
+* If you want to move this authorization to another sample app installation, you need to copy the **deviceInfo** object within `AlexaClientSDKConfig.json` to the new installation. You will also need to copy the file `"$HOME/my_project/application-necessities/cblAuthDelegate.db"` to the new installation, and update **AlexaClientSDKConfig.json** in the new installation so that the **cblAuthDelegate's databaseFilePath** property points to it.
 
 ## Use the sample app
 
