@@ -175,7 +175,7 @@ You'll modify the **AlexaClientSDKConfig.json** configuration file, which comes 
 
     **IMPORTANT**: Create a backup of your `AlexaClientSDKConfig.json` file. Subsequent builds will reset the contents of this file.
 
-### 2. Finish authorization
+### 2. Finish authorization using Login with Amazon
 
 1. Navigate to your **build** folder, and initialize the SampleApp:
 
