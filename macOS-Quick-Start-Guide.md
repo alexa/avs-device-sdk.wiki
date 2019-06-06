@@ -129,14 +129,14 @@ You must [register an AVS Product and Create a Security Profile](https://github.
 
 ### Set up the configuration file
 
-You'll use the **genConfig.sh** script to modify the **AlexaClientSDKConfig.json** configuration file, which come with the SDK, to authorize the sample app with the Alexa cloud using [Login with Amazon (LWA)](https://login.amazon.com/). The following dependencies are used during this process:
+You'll use the **genConfig.sh** script to modify the **AlexaClientSDKConfig.json** configuration file, both which come with the SDK, to authorize the sample app with the Alexa cloud using [Login with Amazon (LWA)](https://login.amazon.com/). These dependencies are used during this process:
 
 #### Dependencies
 
 | Name | Description | Location |
 | :----| :-----------| :--------|
 | **AlexaClientSDKConfig.json** | The configuration file that you'll use to authorize the sample app with the Alexa cloud. | Comes with the SDK: **avs-device-sdk/Integration/AlexaClientSDKConfig.json** |
-| **genConfig.sh** | The configuration file generator. | Comes with the SDK: **avs-device-sdk/tools/Install/genConfig.sh** |
+| **genConfig.sh** | The configuration file generator that is used to modify AlexaClientSDKConfig.json, using a few arguments. | Comes with the SDK: **avs-device-sdk/tools/Install/genConfig.sh** |
 | **config.json** |  Downloaded when you [created a security profile](https://github.com/alexa/avs-device-sdk/wiki/Create-Security-Profile#create-a-security-profile) during the product registration process. | Your download location. |
 
 1. First, move the **config.json** file into the **avs-device-sdk/tools/Install/** directory:
