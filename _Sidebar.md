@@ -3,7 +3,8 @@
 **API Reference**
 * [API Reference](https://alexa.github.io/avs-device-sdk/)
 
-**Quick Start Guides**
+**Quick-start Guides**
+* [All Quick-start Guides](https://github.com/alexa/avs-device-sdk/wiki/All-Quick-Start-Guides) 
 * [For Android](https://github.com/alexa/avs-device-sdk/wiki/Android-Quick-Start-Guide)
 * [Cross-compile for iOS](https://github.com/alexa/avs-device-sdk/wiki/How-to-cross-compile-the-AVS-Device-SDK-for-iOS)
 * [Generic Linux](https://github.com/alexa/avs-device-sdk/wiki/Linux-Reference-Guide)  
