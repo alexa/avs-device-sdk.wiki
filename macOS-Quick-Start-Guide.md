@@ -79,8 +79,7 @@ xcode-select --version
      tar xf pa_stable_v190600_20161030.tgz
 
      cd portaudio
-     ./configure --disable-mac-universal
-     make
+     ./configure --disable-mac-universal && make
      ```
 
 7. Set the [libffi](http://sourceware.org/libffi/) package configuration path:
