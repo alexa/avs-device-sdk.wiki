@@ -93,10 +93,10 @@ xcode-select --version
 
 1. You can use [CMake](https://cmake.org/) parameters to customize the sample app. For example, to get debug logs from the sample app, include the `-DCMAKE_BUILD_TYPE=DEBUG` option.
 
-    In this example, it enables [GStreamer](https://gstreamer.freedesktop.org/) and [PortAudio](http://www.portaudio.com/), specifies the curl-openssl library location, and enables debug logging:
+    In this example, [GStreamer](https://gstreamer.freedesktop.org/) and [PortAudio](http://www.portaudio.com/) are enabled, and we are creating a debug build.
 
     ```shell
-    cd /Users/username/my_project/build
+    cd /Users/username/my_project/build/
 
     cmake /Users/username/my_project/source/avs-device-sdk \
     -DGSTREAMER_MEDIA_PLAYER=ON \
@@ -130,7 +130,7 @@ You must [register an AVS Product and Create a Security Profile](https://github.
 
 ### Set up the configuration file
 
-You'll modify the **AlexaClientSDKConfig.json** configuration file, which comes with the SDK, to authorize the app with the Alexa cloud using [Login with Amazon (LWA)](https://login.amazon.com/). The following dependencies are used during this process:
+You'll use the **genConfig.sh** script to modify the **AlexaClientSDKConfig.json** configuration file, which come with the SDK, to authorize the sample app with the Alexa cloud using [Login with Amazon (LWA)](https://login.amazon.com/). The following dependencies are used during this process:
 
 #### Dependencies
 
@@ -140,19 +140,19 @@ You'll modify the **AlexaClientSDKConfig.json** configuration file, which comes 
 | **genConfig.sh** | The configuration file generator. | Comes with the SDK: **avs-device-sdk/tools/Install/genConfig.sh** |
 | **config.json** |  Downloaded when you [created a security profile](https://github.com/alexa/avs-device-sdk/wiki/Create-Security-Profile#create-a-security-profile) during the product registration process. | Your download location. |
 
-1. First, move the **config.json** file into the **avs-device-sdk/tools/Install** directory:
+1. First, move the **config.json** file into the **avs-device-sdk/tools/Install/** directory:
 
     ```sh
-    mv /Users/username/Downloads/config.json /Users/username/my_project/source/avs-device-sdk/tools/Install
+    mv /Users/username/Downloads/config.json /Users/username/my_project/source/avs-device-sdk/tools/Install/
     ```
 
 2. Next, create a database directory; this is the dynamic database used by **AlexaClientSDKConfig.json**:
 
     ```sh
-    mkdir Users/username/my_project/build/Integration/database
+    cd Users/username/my_project/build/Integration/ mkdir database
     ```
 
-3. Now, run `genConfig.sh`  from the **Users/username/my_project/source/avs-device-sdk/tools/Install** directory, with these arguments:
+3. Now, run `genConfig.sh`  from the **Users/username/my_project/source/avs-device-sdk/tools/Install/** directory, with these arguments:
 
     **Arguments**:
 
@@ -165,7 +165,7 @@ You'll modify the **AlexaClientSDKConfig.json** configuration file, which comes 
     For example:
 
     ```sh
-    cd Users/username/my_project/source/avs-device-sdk/tools/Install
+    cd Users/username/my_project/source/avs-device-sdk/tools/Install/
 
     bash genConfig.sh config.json device_serial_number \
     /Users/username/my_project/build/Integration/database \
@@ -180,7 +180,7 @@ You'll modify the **AlexaClientSDKConfig.json** configuration file, which comes 
 1. Navigate to your **build** folder, and initialize the SampleApp:
 
     ```shell
-    cd Users/username/my_project/build
+    cd Users/username/my_project/build/
     ./SampleApp/src/SampleApp ./Integration/AlexaClientSDKConfig.json
     ```
 
