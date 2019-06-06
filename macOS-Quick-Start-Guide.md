@@ -270,8 +270,8 @@ You can designate aliases to launch the sample app. To do this:
 1. Open `~/.bash_profile`. Add these aliases and **save**:  
    **IMPORTANT**: Make sure you update the paths to match your folder structure.  
    ```sh
-   alias alexac="~/{my_project}/{build}/SampleApp/src/SampleApp {build}/Integration/AlexaClientSDKConfig.json"
-   alias alexacdebug="~/{my_project/build}/SampleApp/src/SampleApp ~/{my_project}/{build}/Integration/AlexaClientSDKConfig.json DEBUG9"
+   alias alexac="/Users/username/my_project/build/SampleApp/src/SampleApp build/Integration/AlexaClientSDKConfig.json"
+   alias alexacdebug="/Users/username/my_project/build/SampleApp/src/SampleApp /Users/username/my_project/build/Integration/AlexaClientSDKConfig.json DEBUG9"
    ```
 2. After you've added these aliases, make sure to activate your `~/.bash_profile`:  
    ```shell
