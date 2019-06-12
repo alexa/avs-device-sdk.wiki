@@ -1,6 +1,6 @@
-If you've already installed a version of the SDK, upgrading it's fairly straightforward. We recommend that you perform a clean build of the SDK each time that you'd like to update to another version, because each update may touch a number of files within the SDK repository.
+If you've already installed a version of the SDK, updating it's fairly straightforward. We recommend that you perform a clean build of the SDK each time that you'd like to install a later version, because each update may touch a number of files within the SDK repository.
 
-## Upgrade instructions
+## Update instructions
 
 1. Stash a copy of the configuration file that was used to authorize the sample app with Alexa. For example, for macOS this is **AlexaClientSDKConfig.json**, and for Raspberry Pi this is **config.json**.
 2. Do a `git pull` from within your **avs-device-sdk** source directory.
