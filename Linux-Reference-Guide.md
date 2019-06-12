@@ -287,3 +287,7 @@ You can designate aliases to launch the sample app. To do this:
    ```
    alexac  
    ```
+
+## Updating the SDK
+
+To update the SDK, follow [these instructions](https://github.com/alexa/avs-device-sdk/wiki/Updating-the-SDK).
