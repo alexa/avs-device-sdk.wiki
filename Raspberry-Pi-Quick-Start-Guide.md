@@ -6,7 +6,7 @@ This guide provides step-by-step instructions to set up the Alexa Voice Service 
 
 Follow these [instructions](https://github.com/alexa/avs-device-sdk/wiki/Create-Security-Profile) to register your product and create a security profile. You can skip this step if you have a registered product you'd like to test with.
 
-## Setup your environment
+## Set up your environment
 
 Let's create a few folders to organize our files. This guide presumes that everything is built in `/home/pi`, which we will presume is your home directory. If you choose to use different folder names, please update the commands throughout this guide accordingly.
 
