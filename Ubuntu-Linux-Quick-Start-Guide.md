@@ -335,3 +335,7 @@ For example:
        make all test
        ```
     For additional details, see [Unit and Integration Tests](https://github.com/alexa/avs-device-sdk/wiki/Unit-and-Integration-Tests).
+
+## Update the SDK 
+
+To update the SDK, follow [these instructions[(https://github.com/alexa/avs-device-sdk/wiki/Updating-the-SDK).
