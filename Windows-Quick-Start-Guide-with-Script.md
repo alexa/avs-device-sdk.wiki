@@ -155,4 +155,5 @@ See the [Troubleshooting Guide](https://github.com/alexa/avs-device-sdk/wiki/Tro
 ## Additional Resources
 
 * [Cmake parameters](https://github.com/alexa/avs-device-sdk/wiki/cmake-options)
-* [Unit and Integration Tests](https://github.com/alexa/avs-device-sdk/wiki/Unit-and-Integration-Tests)  
+* [Unit and Integration Tests](https://github.com/alexa/avs-device-sdk/wiki/Unit-and-Integration-Tests) 
+* [Updating the SDK](https://github.com/alexa/avs-device-sdk/wiki/Updating-the-SDK)
