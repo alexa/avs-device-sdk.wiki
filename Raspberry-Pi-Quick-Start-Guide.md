@@ -284,7 +284,8 @@ If you are using `PulseAudio`, you **must** disable `PulseAudio` Bluetooth plugi
     pulseaudio --start
     ```
 
-## Next Steps  
+## Additional Resources  
 
 * [Build Options](https://github.com/alexa/avs-device-sdk/wiki/Build-Options)  
-* [Unit and Integration Tests](https://github.com/alexa/avs-device-sdk/wiki/Unit-and-Integration-Tests)  
+* [Unit and Integration Tests](https://github.com/alexa/avs-device-sdk/wiki/Unit-and-Integration-Tests) 
+* [Updating the SDK](https://github.com/alexa/avs-device-sdk/wiki/Updating-the-SDK)
