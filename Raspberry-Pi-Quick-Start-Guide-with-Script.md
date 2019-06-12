@@ -125,3 +125,7 @@ After you've built the AVS Device SDK, we recommend running integration and unit
 ```sh
 sudo bash test.sh
 ```
+
+## Updating the SDK
+
+To update the SDK, follow [these instructions](https://github.com/alexa/avs-device-sdk/wiki/Updating-the-SDK).
