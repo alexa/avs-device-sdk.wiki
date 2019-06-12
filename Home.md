@@ -19,9 +19,9 @@ The AVS Device SDK for C++ relies on Login With Amazon (LWA) to authorize your c
 
 * [AVS Device SDK API Reference](https://alexa.github.io/avs-device-sdk/)  
 
-### Developer guides
+### Quick-start guides
 
-Developer guides are available for these platforms:
+Developer quick-start guides are available for these platforms:
 
 * [Android](https://github.com/alexa/avs-device-sdk/wiki/Android-Quick-Start-Guide)
 * [Cross-compile for iOS](https://github.com/alexa/avs-device-sdk/wiki/How-to-cross-compile-the-AVS-Device-SDK-for-iOS)
