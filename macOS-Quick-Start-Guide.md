@@ -81,11 +81,16 @@ xcode-select --version
      cd portaudio
      ./configure --disable-mac-universal && make
      ```
+7. Obtain the correct PKG_CONFIG_PATH path and modification:
 
-7. Set the [libffi](http://sourceware.org/libffi/) package configuration path:
+   ```
+   brew info openssl
+   ```
+
+8. Update the [libffi](http://sourceware.org/libffi/) package configuration path to the path that you just obtained:
 
     ```
-    export PKG_CONFIG_PATH="/usr/local/opt/libffi/lib/pkgconfig:/usr/local/Cellar/openssl/1.0.2r/lib/pkgconfig:$PKG_CONFIG_PATH"
+    export PKG_CONFIG_PATH="/usr/local/opt/libffi/lib/pkgconfig:/_path-to-openssl_/lib/pkgconfig:$PKG_CONFIG_PATH
     ```
 
 ## Build the sample app
