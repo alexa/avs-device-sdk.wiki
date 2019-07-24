@@ -36,6 +36,8 @@ The SDK depends on libcurl, nghttp2, OpenSSL and the dependencies of those libra
 | [OpenSSL](https://www.openssl.org/source/) | 1.0.2       |
 | [Doxygen](http://www.stack.nl/~dimitri/doxygen/download.html)      | 1.8.13       |
 
+**Note:** For security reasons, always use the latest version of these dependencies available from your Package Manager. If you are building from source, ensure that you are building a version that has been patched against the latest security vulnerabilities. However, note that only the minimum version listed in the above table has been tested by the avs-device-sdk team.
+
 ### Core music provider dependencies  
 
 Your build of the SDK is required to support playback of music. To enable support for [AVS music service providers](https://developer.amazon.com/docs/alexa-voice-service/music-service-providers.html) the following libraries and packages, and their dependencies, are required:
