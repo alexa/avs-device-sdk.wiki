@@ -125,7 +125,7 @@ You must [register an AVS Product and Create a Security Profile](https://github.
 
 ### Finish authorization using Login with Amazon
 
-1. Initialize the sample app using the `startsample.sh` script that you downloaded during [**Get Started** > **Step 6**](https://github.com/alexa/avs-device-sdk/wiki/Android-Quick-Start-Guide/_edit#get-started).
+1. Initialize the sample app using the `startsample.sh` script that you previously generated when you ran the `setup.sh` script. Type the following command to run `startsample.sh`.
 
     `bash startsample.sh`
 
