@@ -125,11 +125,9 @@ You must [register an AVS Product and Create a Security Profile](https://github.
 
 ### Finish authorization using Login with Amazon
 
-1. Initialize the sample app using the `startsample.sh` script that you previously generated when you ran the `setup.sh` script. Type the following command to run `startsample.sh`.
+1. Initialize the sample app using the `startsample.sh` script that you previously generated when you ran the `setup.sh` script. Type `bash startsample.sh` to run the sample app.
 
-    `bash startsample.sh`
-
-     Note: this script is a batch file, and not a bash script. You can run the script either from the command line, or by locating the file and then double-clicking it.
+     Note: Because this script is a batch file and not a bash script, you can run the script either from the command line, or by locating the file and then double-clicking it.
 
 2. Wait for the sample app to display a message like this:
     ```sh
