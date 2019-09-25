@@ -83,14 +83,15 @@ Note: if you exit out of sample app via the `k` command, the `CBLAuthDelegate` d
 
 ## Use the sample app
 
-Now that you have a working sample app, try an interaction with Alexa.
+Now that the sample app is running, you can talk to Alexa and try out an interaction. 
 
 If you have quit the sample app, start it again by running:
     `startsample.bat``
 
 ### Interact with Alexa using tap-to-talk
 
-Press *T+Enter*, and ask Alexa something.
+Press *T+Enter*, and ask Alexa something. 
+NOTE: To interact with the sample app, you might need to plug in a pair of headphones with a microphone attached. 
 
 For example:
 
