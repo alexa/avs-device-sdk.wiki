@@ -92,7 +92,7 @@ If you have quit the sample app, start it again by running:
 
 Press *T+Enter*, and ask Alexa something. 
 
-**Note**: To interact with the sample app, you might need to connect headphones with a microphone to your computer. 
+**Note**: To interact with the sample app, you might need to connect a microphone to your computer. A standard pair of earbuds with a microphone attached will work. 
 
 For example:
 
