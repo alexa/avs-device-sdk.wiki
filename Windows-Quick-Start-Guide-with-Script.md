@@ -3,7 +3,7 @@ This guide provides step-by-step instructions to set up the Alexa Voice Service 
 **WARNING**: This guide doesn't include instructions to enable wake word.
 
 ## Prerequisites
-You must set up MSYS2 (64-bit) installer and Pacman before you can run the SDK.
+You must set up MSYS2 (64-bit) and Pacman before you can run the SDK.
 
 1. Download and run the [MSYS2 (64-bit) installer](http://www.msys2.org/). MSYS2 is a software distribution and building platform for Windows. This will install three different shells: MSYS2, MinGW32, and MinGW64. You will use the MinGW64 shell in the steps below.
 
