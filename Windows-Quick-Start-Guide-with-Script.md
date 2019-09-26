@@ -3,6 +3,7 @@ This guide provides step-by-step instructions to set up the Alexa Voice Service 
 **WARNING**: This guide doesn't include instructions to enable wake word.
 
 ## Prerequisites
+### Set up your environment
 You must set up MSYS2 (64-bit) and Pacman before the AVS Device SDK runs on Windows.
 
 1. Download and run the [MSYS2 (64-bit) installer](http://www.msys2.org/). MSYS2 is a software distribution and building platform for Windows. This installs three different shells: MSYS2, MinGW32, and MinGW64. You need to use the MinGW64 shell in the steps below.
@@ -20,7 +21,7 @@ You must set up MSYS2 (64-bit) and Pacman before the AVS Device SDK runs on Wind
     pacman -Su
     ```
 
-## Download the SDK configuration scripts
+### Download the SDK configuration scripts
 
 Open the MinGW64 shell and run these 3 commands in a single block statement. This downloads three AVS Device SDK configuration scripts into your MinGW64 home directory  (`C:/msys64/home/<user_name>`). These are later used to download and authorize the AVS Device SDK and sample app.
   
