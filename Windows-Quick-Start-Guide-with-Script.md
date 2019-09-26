@@ -87,11 +87,11 @@ Now that the sample app is running, you can talk to Alexa.
 
 ### Interact with Alexa using tap-to-talk
 
-This sample app does not use a wake word. Press *T+Enter*, and ask Alexa something. 
+This sample app does not use a wake word. Instead, press *T+Enter* to talk to Alexa. This simulates a tap-to-talk interaction. Where the tap is equivalent to saying the wake word 'Alexa.'
 
 For example:
 
-**User taps-to-talk** (*T+Enter*): "Alexa, what's the weather like?"
+**You** (*T+Enter*): "What's the weather like?"
 
 **Alexa**: "Right now in Portland, it's 71 degrees with sun..."
 
