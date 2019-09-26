@@ -34,7 +34,7 @@ Open the MinGW64 shell and run these 3 commands in a single block statement. Thi
 
 ### Register your product
 
-Before you can run the AVS Device SDK and sample app, you need to [Register an AVS Product and Create a Security Profile](https://github.com/alexa/avs-device-sdk/wiki/Create-Security-Profile). Once you register your product, you download your config.json file. This file contains your unique clientID and productID associated with your account, and is used in the steps below.
+Before you can run the AVS Device SDK and sample app, you need to [Register an AVS Product and Create a Security Profile](https://github.com/alexa/avs-device-sdk/wiki/Create-Security-Profile). Once you register your product, you download your config.json file. This file contains your unique clientID and productID associated with your account, and is required to complete the steps below.
 
 ### Download the SDK
 
