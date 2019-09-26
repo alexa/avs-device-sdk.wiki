@@ -34,7 +34,7 @@ Note: we recommend running these commands from your home directory (`C:/msys64/h
 
 ## Authorization
 
-Before you can use the AVS Device SDK sample app, you need to link it to your developer account by authorizing it in the Alexa developer portal. 
+Before you can run the AVS Device SDK, you need to link it to your developer account and authorize it in the Alexa developer portal. 
 
 ### Prerequisites
 
