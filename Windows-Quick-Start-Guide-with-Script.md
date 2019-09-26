@@ -40,7 +40,7 @@ Before you can run the AVS Device SDK and sample app, you need to [Register an A
 
 1. Move your **config.json** file to your MinGW64 home directory (`C:/msys64/home/<user_name>`).
 
-2. Open the MinGW64 shell and run **setup.sh** using your `config.json` and a device serial number (DSN) as arguments.  This downloads the SDK, sample app (`startsample.bat`) and any required 3rd party dependencies.
+2. Open the MinGW64 shell and run **setup.sh** using your `config.json` file and a device serial number (DSN) as arguments.  This downloads the SDK, sample app (`startsample.bat`) and any required 3rd party dependencies.
 
     ```
     bash setup.sh config.json -s 998987
