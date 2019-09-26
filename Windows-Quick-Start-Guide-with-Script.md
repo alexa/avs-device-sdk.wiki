@@ -23,6 +23,7 @@ You must set up MSYS2 (64-bit) installer and Pacman before you can run the SDK.
 ## Download the Alexa device SDK 
 
 Open the MinGW64 shell, and run this command to download the Alexa SDK installation and configuration scripts:
+
     ```sh
     wget https://raw.githubusercontent.com/alexa/avs-device-sdk/master/tools/Install/setup.sh \
     wget https://raw.githubusercontent.com/alexa/avs-device-sdk/master/tools/Install/genConfig.sh \
