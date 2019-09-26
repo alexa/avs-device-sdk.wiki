@@ -76,16 +76,16 @@ Before you can run the AVS Device SDK and sample app, you need to [Register an A
 #       Alexa is currently idle!       #
 ########################################
 ```
-8. You are now ready to use the sample app. The next time you start the sample app, you will not need to go through the authorization process.
+8. You are now ready to talk to Alexa. The next time you start the sample app, you will not need to go through the authorization process again. If you close the sample app you can start it again by re-running:
+    `startsample.bat`
 
 Note: if you exit out of sample app via the `k` command, the `CBLAuthDelegate` database will be cleared, and you will need to reauthorize your client.
-
-Note: If you close the sample app, you can start it again by re-running:
-    `startsample.bat`
 
 ## Use the sample app
 
 Now that the sample app is running, you can talk to Alexa and try out an interaction. 
+
+**Note**: This sample app does not use a wake word.
 
 ### Interact with Alexa using tap-to-talk
 
