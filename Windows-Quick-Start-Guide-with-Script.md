@@ -2,7 +2,7 @@ This guide provides step-by-step instructions to set up the Alexa Voice Service 
 
 **WARNING**: This guide doesn't include instructions to enable a wake word. Instead, you initialize Alexa with a keyboard command. 
 
-## Prerequisites
+## Get Started
 ### Set up your environment
 You must set up MSYS2 (64-bit) and Pacman before the AVS Device SDK runs on Windows.
 
