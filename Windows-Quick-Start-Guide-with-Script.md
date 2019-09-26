@@ -20,7 +20,7 @@ You must set up MSYS2 (64-bit) and Pacman before the SDK runs on Windows.
     pacman -Su
     ```
 
-## Download the Alexa device SDK 
+## Download the Alexa Device SDK 
 
 Open the MinGW64 shell, and run this command to download the Alexa SDK installation and configuration scripts:
   
@@ -34,7 +34,7 @@ Open the MinGW64 shell, and run this command to download the Alexa SDK installat
 
 ## Authorization
 
-Before you can use the Device SDK sample app, you'll need to authorize it with the Alexa cloud in order to leverage the full range of Alexa capabilities and features available to the sample app.
+Before you can use the AVS Device SDK sample app, you need to link it to your developer account by authorizing it in the Alexa developer portal. 
 
 ### Prerequisites
 
