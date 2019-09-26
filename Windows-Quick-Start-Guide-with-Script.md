@@ -8,7 +8,7 @@ You must set up MSYS2 (64-bit) and Pacman before the AVS Device SDK runs on Wind
 1. Download and run the [MSYS2 (64-bit) installer](http://www.msys2.org/). MSYS2 is a software distribution and building platform for Windows. This installs three different shells: MSYS2, MinGW32, and MinGW64. You need to use the MinGW64 shell in the steps below.
 
 
-2. Update Pacman, the package management system included with MSYS2. The latest version of Pacman is required to build the SDK. Open the MinGW64 shell, and run this command:
+2. Update Pacman, the package management system included with MSYS2. The latest version of Pacman is required to build the SDK. Open the MinGW64 shell, and run this command.
 
     ```sh
     pacman -Syu
@@ -22,7 +22,7 @@ You must set up MSYS2 (64-bit) and Pacman before the AVS Device SDK runs on Wind
 
 ## Download the AVS Device SDK 
 
-Open the MinGW64 shell, and run these 3 commands in a single block statement. This downloads the AVS Device SDK installation and configuration scripts:
+Open the MinGW64 shell, and run these 3 commands in a single block statement. This downloads the AVS Device SDK installation and configuration scripts.
   
  ```sh  
  wget https://raw.githubusercontent.com/alexa/avs-device-sdk/master/tools/Install/setup.sh \
@@ -30,7 +30,7 @@ Open the MinGW64 shell, and run these 3 commands in a single block statement. Th
  wget https://raw.githubusercontent.com/alexa/avs-device-sdk/master/tools/Install/mingw.sh
  ```
    
- Note: we recommend running these commands from your home directory (`C:/msys64/home/<user_name>`) or your desktop, however, you can run the script anywhere.
+Note: we recommend running these commands from your home directory (`C:/msys64/home/<user_name>`) or your desktop, however, you can run the script anywhere.
 
 ## Authorization
 
