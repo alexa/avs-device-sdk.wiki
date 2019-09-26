@@ -14,7 +14,7 @@ You must set up MSYS2 (64-bit) and Pacman before the SDK runs on Windows.
     pacman -Syu
     ```
 
-3. Finish updating Pacman. Close and Reopen MinGW64, and run this command.
+3. Finish updating Pacman. Close and reopen MinGW64, and run this command.
 
     ```sh
     pacman -Su
