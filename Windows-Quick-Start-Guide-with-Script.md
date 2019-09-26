@@ -2,7 +2,11 @@ This guide provides step-by-step instructions to set up the Alexa Voice Service 
 
 **WARNING**: This guide doesn't include instructions to enable wake word.
 
-## Get started
+## Prerequisites
+You must set up the following Windows components before you can run the SDK.
+
+* MSYS2 (64-bit) installer.
+* Pacman
 
 1. Download and run the MSYS2 (64-bit) installer. MSYS2 is a software distribution and building platform for Windows. This will install three different shells: MSYS2, MinGW32, and MinGW64. You will use the MinGW64 shell in the steps below.
 [Install MSYS2 for Windows 64-bit (x86_64)](http://www.msys2.org/)
@@ -19,7 +23,9 @@ This guide provides step-by-step instructions to set up the Alexa Voice Service 
     pacman -Su
     ```
 
-4. Download the installation script and configuration file. Open the MinGW64 shell, and run this command to download the installation and configuration scripts:
+## Download the Alexa device SDK 
+
+Open the MinGW64 shell, and run this command to download the Alexa SDK installation and configuration scripts:
     ```sh
     wget https://raw.githubusercontent.com/alexa/avs-device-sdk/master/tools/Install/setup.sh \
     wget https://raw.githubusercontent.com/alexa/avs-device-sdk/master/tools/Install/genConfig.sh \
