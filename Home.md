@@ -30,6 +30,17 @@ Developer quick-start guides are available for these platforms:
 * [Ubuntu Linux](https://github.com/alexa/avs-device-sdk/wiki/Ubuntu-Linux-Quick-Start-Guide)
 * [Windows 64-bit](https://github.com/alexa/avs-device-sdk/wiki/Windows-Quick-Start-Guide-with-Script)
 
+### Other Guides + Optimizations
+
+Additional guides are available to help you configure the SDK.
+
+* [Authorizing AVS Device SDK Software with AVS](https://github.com/alexa/avs-device-sdk/wiki/Authorizing-AVS-Device-SDK-Software-with-AVS)
+* [Build libcurl with mbed TLS and nghttp2](https://github.com/alexa/alexa-client-sdk/wiki/Build-libcurl-with-mbed-TLS-and-nghttp2)
+* [Build libcurl with nghttp2 for macOS](https://github.com/alexa/alexa-client-sdk/wiki/How-to-build-libcurl-with-nghttp2-for-macos)
+* [Optimize libcurl for Size](https://github.com/alexa/alexa-client-sdk/wiki/Optimize-libcurl)   
+* [Runtime Configuration for CA Certificates](https://github.com/alexa/avs-device-sdk/wiki/Runtime-Configuration-for-CA-Certificates)
+* [Updating the SDK](https://github.com/alexa/avs-device-sdk/wiki/Updating-the-SDK)
+
 ## Hardware development kits
 
 You can prototype with [AVS development kits](https://developer.amazon.com/alexa-voice-service/dev-kits).
