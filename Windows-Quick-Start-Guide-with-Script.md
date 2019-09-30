@@ -3,7 +3,14 @@ This guide provides step-by-step instructions to set up the Alexa Voice Service 
 **WARNING**: This guide doesn't include instructions to enable a wake word. Instead, you initialize Alexa with a keyboard command. 
 
 ## Get Started
-### Set up your environment
+
+### Register your product with Amazon.
+
+Before you can run the AVS Device SDK and sample app, you need to [Register an AVS Product and Create a Security Profile](https://github.com/alexa/avs-device-sdk/wiki/Create-Security-Profile). Upon completion, you’ll download a config.json file that contains your client ID and client secret. These are used to retrieve access and refresh tokens to authorize your interactions with Alexa. Save the config.json file somewhere easily accessible, as you will need it in the steps below. 
+
+You can skip this step if you have a registered product you'd like to test with.
+
+### Set up your Windows environment
 You must set up MSYS2 (64-bit) and Pacman before the AVS Device SDK runs on Windows.
 
 1. Download and run the [MSYS2 (64-bit) installer](http://www.msys2.org/). MSYS2 is a software distribution and building platform for Windows. This installs three different shells: MSYS2, MinGW32, and MinGW64. You need to use the MinGW64 shell in the steps below.
@@ -33,13 +40,9 @@ Open the MinGW64 shell and run these 3 commands in a single block statement. Thi
    
 ## Set up the SDK
 
-### Register your product
-
-Before you can run the AVS Device SDK and sample app, you need to [Register an AVS Product and Create a Security Profile](https://github.com/alexa/avs-device-sdk/wiki/Create-Security-Profile). Once you register your product, you download your config.json file. This file contains your unique clientID and productID associated with your account, and is required to complete the steps below.
-
 ### Download the SDK
 
-1. Move your **config.json** file to your MinGW64 home directory (`C:/msys64/home/<user_name>`).
+1. Move your **config.json** file to your MinGW64 home directory (`C:/msys64/home/<user_name>`). 
 
 2. Open the MinGW64 shell and run **setup.sh** using your `config.json` file and a device serial number (DSN) as arguments.  
 
