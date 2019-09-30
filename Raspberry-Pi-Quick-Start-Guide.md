@@ -1,6 +1,14 @@
-This guide provides step-by-step instructions to set up the Alexa Voice Service (AVS) Device SDK on a Raspberry Pi running [Raspbian Stretch with Desktop](https://www.raspberrypi.org/downloads/raspbian/). When finished, you'll have a working sample app to test interactions with Alexa.  
+This guide provides step-by-step instructions to set up the Alexa Voice Service (AVS) Device SDK on a Raspberry Pi 3 running [Raspbian Stretch with Desktop](https://www.raspberrypi.org/downloads/raspbian/). When finished, you'll have a working sample app to test interactions with Alexa.  
 
-**IMPORTANT**: If your Raspberry Pi is not running Raspbian Stretch With Desktop use [these instructions to upgrade](https://www.raspberrypi.org/blog/raspbian-stretch/). If you choose to build with Raspbian Jessie, you need to build certain dependencies from source (see commit [a5646fc](https://github.com/alexa/avs-device-sdk/wiki/Raspberry-Pi-Quick-Start-Guide/a5646fc9e6dde8128c940b86a9bbece7f65c1ace) for instructions).  
+Before you get started, we recommend watching [Getting Started with the AVS Device SDK](https://www.youtube.com/watch?v=F5DixCPJYo8) to establish a working knowledge of how the SDK works.
+
+To finish this tutorial, here is what you'll do.
+
+1. Register your device with Amazon.
+2. Install and configure dependencies for the AVS Device SDK on your Raspberry Pi.
+3. Build the SDK and run the sample app on your Raspberry Pi.
+
+**IMPORTANT**: Your Raspberry Pi needs to be run Raspbian Stretch With Desktop to follow this tutorial. See [these instructions to upgrade](https://www.raspberrypi.org/blog/raspbian-stretch/). If you choose to build with Raspbian Jessie, you need to build certain dependencies from source (see commit [a5646fc](https://github.com/alexa/avs-device-sdk/wiki/Raspberry-Pi-Quick-Start-Guide/a5646fc9e6dde8128c940b86a9bbece7f65c1ace) for instructions).  
 
 ## Register a product
 
