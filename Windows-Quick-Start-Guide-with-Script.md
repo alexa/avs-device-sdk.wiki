@@ -1,5 +1,11 @@
 This guide provides step-by-step instructions to set up the Alexa Voice Service (AVS) Device SDK on 64-bit Windows. When finished, you'll have a working sample app to test interactions with Alexa.
 
+To finish this tutorial, here is what you'll need to do.
+
+1. Register your device with Amazon.
+2. Set up your Windows environment. 
+3. Build the SDK and run the sample app.
+
 **WARNING**: This guide doesn't include instructions to enable a wake word. Instead, you initialize Alexa with a keyboard command. 
 
 ## Get Started
