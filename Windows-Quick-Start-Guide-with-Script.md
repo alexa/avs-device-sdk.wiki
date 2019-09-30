@@ -4,7 +4,7 @@ This guide provides step-by-step instructions to set up the Alexa Voice Service 
 
 ## Get Started
 
-### Register your product with Amazon.
+### Register your product with Amazon
 
 Before you can run the AVS Device SDK and sample app, you need to [Register an AVS Product and Create a Security Profile](https://github.com/alexa/avs-device-sdk/wiki/Create-Security-Profile). Upon completion, you’ll download a config.json file that contains your client ID and client secret. These are used to retrieve access and refresh tokens to authorize your interactions with Alexa. Save the config.json file somewhere easily accessible, as you will need it in the steps below. 
 
