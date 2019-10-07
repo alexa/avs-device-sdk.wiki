@@ -12,7 +12,7 @@ To finish this tutorial, here is what you'll do.
 
 ## Prerequisites  
 
-**Required Hardware**
+### Required Hardware
 
 1. **Raspberry Pi 3** (Recommended) or **Pi 2 Model B** (Supported)  - Buy at Amazon - [Pi 3](https://amzn.com/B01CD5VC92) or [Pi 2](http://amzn.com/B00T2U7R7I).
 2. **Micro-USB power cable** for Raspberry Pi.
