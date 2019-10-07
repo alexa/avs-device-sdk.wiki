@@ -25,9 +25,11 @@ To finish this tutorial, here is what you'll do.
    **Note:** Pi 3 has built-in WiFi.
 9. You can use any HDMI monitor and USB Keyboard/Mouse for these tutorials.
 
-## Register a product
+### Register your product with Amazon
 
-Follow these [instructions](https://github.com/alexa/avs-device-sdk/wiki/Create-Security-Profile) to register your product and create a security profile. You can skip this step if you have a registered product you'd like to test with.
+Before you can run the AVS Device SDK and sample app, you need to [Register an AVS Product and Create a Security Profile](https://github.com/alexa/avs-device-sdk/wiki/Create-Security-Profile). Upon completion, you’ll download a config.json file that contains your client ID and client secret. These are used to retrieve access and refresh tokens to authorize your interactions with Alexa. Save the config.json file somewhere easily accessible, as you will need it in the steps below. 
+
+You can skip this step if you have a registered product you'd like to test with.
 
 ## Set up your environment
 
