@@ -8,8 +8,6 @@ To finish this tutorial, here is what you'll do.
 2. Install and configure dependencies for the AVS Device SDK on your Raspberry Pi.
 3. Build the SDK and run the sample app on your Raspberry Pi.
 
-**IMPORTANT**: Your Raspberry Pi needs to be run Raspbian Stretch With Desktop to follow this tutorial. See [these instructions to upgrade](https://www.raspberrypi.org/blog/raspbian-stretch/). If you choose to build with Raspbian Jessie, you need to build certain dependencies from source (see commit [a5646fc](https://github.com/alexa/avs-device-sdk/wiki/Raspberry-Pi-Quick-Start-Guide/a5646fc9e6dde8128c940b86a9bbece7f65c1ace) for instructions).  
-
 ## Prerequisites  
 
 ### Required Hardware
@@ -24,6 +22,11 @@ To finish this tutorial, here is what you'll do.
 8. (Optional) WiFi Wireless Adapter for Pi 2 ([Buy on Amazon](http://www.amazon.com/CanaKit-Raspberry-Wireless-Adapter-Dongle/dp/B00GFAN498/)).
    **Note:** Pi 3 has built-in WiFi.
 9. You can use any HDMI monitor and USB Keyboard/Mouse for these tutorials.
+
+### Required Software
+- **Raspbian Stretch With Desktop** - You need to run [Raspbian Strech](https://www.raspberrypi.org/blog/raspbian-stretch/) to successfully complete this tutorial.
+-  **Raspbian Jessie** - If you choose to build with Rasbian Jessie you need to build certain dependencies from source (see commit [a5646fc](https://github.com/alexa/avs-device-sdk/wiki/Raspberry-Pi-Quick-Start-Guide/a5646fc9e6dde8128c940b86a9bbece7f65c1ace) for instructions).  
+
 
 ### Register your product with Amazon
 
