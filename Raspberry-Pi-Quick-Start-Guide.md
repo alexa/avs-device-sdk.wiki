@@ -205,7 +205,7 @@ Follow these steps to setup `AlexaClientSDKConfig.json` using `genConfig.sh`:
 
 A fresh Raspbian Stretch image requires updates to `/.asoundrc` before we can test the microphone. With your favorite text editor, open `~/.asoundrc`. For example:
 
-* Terminal editor:  `nano ~/.asoundrc`  
+* Terminal editor:  `sudo nano ~/.asoundrc`  
 * GUI-based editor:  `gedit ~/.asoundrc`  
 
 Then add these lines to the file and save:  
