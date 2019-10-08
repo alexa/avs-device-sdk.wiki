@@ -241,9 +241,10 @@ sudo apt-get install sox -y && rec test.wav
 If everything works, you should see a message indicating that audio is recording. To exit, hit **Control + C**.
 
 ## Run and authorize  
-Navigate to your *BUILD* folder, `cd /home/pi/sdk-folder/sdk-build`,  then:
+Navigate to your *BUILD* folder,  then:
 1. Start the sample app:
 ```sh
+cd /home/pi/sdk-folder/sdk-build
 ./SampleApp/src/SampleApp ./Integration/AlexaClientSDKConfig.json
 ```
 2. Wait for the sample app to display a message like this:
