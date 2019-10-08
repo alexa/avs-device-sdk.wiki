@@ -178,6 +178,13 @@ Follow these steps to setup `AlexaClientSDKConfig.json` using `genConfig.sh`:
     {{path to build}}/Integration/AlexaClientSDKConfig.json
     ```
 
+    Example:
+    ``` 
+    bash genConfig.sh config.json 12345 /home/pi/sdk-folder/db/ /home/pi/sdk-folder/sdk-source/avs-device-sdk 
+    /home/pi/sdk-folder/sdk-source/avs-device-sdk/Integration/AlexaClientSDKConfig.json
+    ```
+
+
     Parameters:
 
     * `config.json`: Downloaded when you created your security profile. It should contain the following:
@@ -195,7 +202,7 @@ Follow these steps to setup `AlexaClientSDKConfig.json` using `genConfig.sh`:
         ```sh
         sudo bash setup.sh config.json -s 998987
         ```
-    * **{{path to database}}**: Specifies where the databases will be located.
+    * **{{path to database}}**: Specifies where the databases will be located. Choose any folder you want.
     * **{{path to source folder}}**: Specifies the root directory where the avs-device-sdk source code is located.
     * **{{path to build}}**: Specifies where the build folder is, which contains the **Integration/AlexaClientSDKConfig.json** file.
 
