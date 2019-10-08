@@ -207,13 +207,29 @@ Follow these steps to setup `AlexaClientSDKConfig.json` using `genConfig.sh`:
     * **{{path to source folder}}**: Specifies the root directory where the avs-device-sdk source code is located.
     * **{{path to build}}**: Specifies where the build folder is, which contains the **Integration/AlexaClientSDKConfig.json** file.
 
-3. Once AlexaClientSDKConfig.json generates, you must add a gstreamer object. Open AlexaClientSDKConfig.json and paste the following in.
+3. Once AlexaClientSDKConfig.json generates, you must add a gstreamer object to it. Open AlexaClientSDKConfig.json and paste the gstreamer object at the top of the file.  
+   
+```
+   {
 
-    ```
      "gstreamerMediaPlayer":{
-      audioSink":"alsasink"
-      }
-    ```
+       audioSink":"alsasink"
+       },
+     
+     // the rest of the default AlexaClientSDKConfig.json configurations start here
+    
+     "cblAuthDelegate":{
+        // Path to CBLAuthDelegate's database file. e.g. /home/ubuntu/Build/cblAuthDelegate.db
+        // Note: The directory specified must be valid.
+        // The database file (cblAuthDelegate.db) will be created by SampleApp, do not create it yourself.
+        // The database file should only be used for CBLAuthDelegate (don't use it for other components of SDK)
+        "databaseFilePath":"${SDK_CBL_AUTH_DELEGATE_DATABASE_FILE_PATH}"
+       },
+    
+    ...
+
+    }
+   ```
 **IMPORTANT**: Create a backup of your `AlexaClientSDKConfig.json` file. Subsequent builds will reset the contents of this file.
 
 ## Test the microphone  
