@@ -242,10 +242,10 @@ If everything works, you should see a message indicating that audio is recording
 
 ## Run and authorize  
 Navigate to your *BUILD* folder,  then:
-1. Start the sample app:
+1. Set up an environment variable and start the sample app:
 ```sh
 cd /home/pi/sdk-folder/sdk-build
-./SampleApp/src/SampleApp ./Integration/AlexaClientSDKConfig.json
+PA_ALSA_PLUGHW=1 ./SampleApp/src/SampleApp ./Integration/AlexaClientSDKConfig.json
 ```
 2. Wait for the sample app to display a message like this:
 ```sh
