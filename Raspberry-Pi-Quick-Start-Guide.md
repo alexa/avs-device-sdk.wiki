@@ -141,7 +141,7 @@ make SampleApp -j2
 
 If you want to build the rest of the SDK, including unit and integration tests, run `make` instead of `make SampleApp`.
 
-## Setup your configuration
+## Set up your configuration file
 
 ### `genConfig.sh`
 
@@ -207,6 +207,13 @@ Follow these steps to setup `AlexaClientSDKConfig.json` using `genConfig.sh`:
     * **{{path to source folder}}**: Specifies the root directory where the avs-device-sdk source code is located.
     * **{{path to build}}**: Specifies where the build folder is, which contains the **Integration/AlexaClientSDKConfig.json** file.
 
+3. Once AlexaClientSDKConfig.json generates, you must add a gstreamer object. Open AlexaClientSDKConfig.json and paste the following in.
+
+    ```
+     "gstreamerMediaPlayer":{
+      audioSink":"alsasink"
+      }
+    ```
 **IMPORTANT**: Create a backup of your `AlexaClientSDKConfig.json` file. Subsequent builds will reset the contents of this file.
 
 ## Test the microphone  
