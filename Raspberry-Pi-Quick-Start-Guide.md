@@ -145,7 +145,7 @@ If you want to build the rest of the SDK, including unit and integration tests, 
 
 ### `genConfig.sh`
 
-`genConfig.sh` is a configuration file generator script that is included with v1.10.0 or greater of the SDK, located in the **tools/Install** folder. It uses data from **config.json** and the arguments below, to populate `AlexaClientSDKConfig.json` in order to authorize with LWA.
+`genConfig.sh` is a configuration file generator script that is included with v1.10.0 or greater of the SDK, located in the **tools/Install** folder (`/home/pi/sdk-folder/sdk-source/avs-device-sdk/tools/Install`). It uses data from **config.json** and the arguments below, to populate `AlexaClientSDKConfig.json` in order to authorize with LWA.
 
 Follow these steps to setup `AlexaClientSDKConfig.json` using `genConfig.sh`:
 
