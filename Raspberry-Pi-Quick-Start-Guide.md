@@ -1,6 +1,6 @@
-This guide provides step-by-step instructions to set up the Alexa Voice Service (AVS) Device SDK on a Raspberry Pi 3 running [Raspbian Stretch with Desktop](https://www.raspberrypi.org/downloads/raspbian/). When finished, you'll have a working sample app to test interactions with Alexa.  
+``This guide provides step-by-step instructions to set up the Alexa Voice Service (AVS) Device SDK on a Raspberry Pi 3 running [Raspbian Stretch with Desktop](https://www.raspberrypi.org/downloads/raspbian/). When finished, you'll have a working sample app to test interactions with Alexa.  
 
-Before you get started, we recommend watching [Getting Started with the AVS Device SDK](https://www.youtube.com/watch?v=F5DixCPJYo8) to establish a working knowledge of how the SDK works.
+Before you get started, we recomm``end watching [Getting Started with the AVS Device SDK](https://www.youtube.com/watch?v=F5DixCPJYo8) to establish a working knowledge of how the SDK works.
 
 To finish this tutorial, here is what you'll do.
 
@@ -85,7 +85,10 @@ tar zxf pa_stable_v190600_20161030.tgz
 
 cd portaudio
 ./configure --without-jack
+```
 
+Once that command has finished, run make.
+```
 make
 ```  
 
