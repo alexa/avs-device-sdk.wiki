@@ -175,7 +175,7 @@ Follow these steps to setup `AlexaClientSDKConfig.json` using `genConfig.sh`:
     bash genConfig.sh config.json {device serial number} \
     /{{path to database}} \
     /{{path to source folder}}/avs-device-sdk \
-    {{path to build}}/Integration/AlexaClientSDKConfig.json
+    {{path to source}}/Integration/AlexaClientSDKConfig.json
     ```
 
     Example:
