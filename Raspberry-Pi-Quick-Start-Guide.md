@@ -180,7 +180,7 @@ Follow these steps to setup `AlexaClientSDKConfig.json` using `genConfig.sh`:
 
     Example:
     ``` 
-    bash genConfig.sh config.json 12345 /home/pi/sdk-folder/db/ \
+    bash genConfig.sh config.json 12345 /home/pi/sdk-folder/db \
     /home/pi/sdk-folder/sdk-source/avs-device-sdk \
     /home/pi/sdk-folder/sdk-build/avs-device-sdk/Integration/AlexaClientSDKConfig.json
     ```
