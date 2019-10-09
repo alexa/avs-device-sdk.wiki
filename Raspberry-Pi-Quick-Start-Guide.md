@@ -175,14 +175,14 @@ Follow these steps to setup `AlexaClientSDKConfig.json` using `genConfig.sh`:
     bash genConfig.sh config.json {device serial number} \
     /{{path to database}} \
     /{{path to source folder}}/avs-device-sdk \
-    {{path to source}}/Integration/AlexaClientSDKConfig.json
+    {{path to build}}/Integration/AlexaClientSDKConfig.json
     ```
 
     Example:
     ``` 
     bash genConfig.sh config.json 12345 /home/pi/sdk-folder/db/ \
     /home/pi/sdk-folder/sdk-source/avs-device-sdk \
-    /home/pi/sdk-folder/sdk-source/avs-device-sdk/Integration/AlexaClientSDKConfig.json
+    /home/pi/sdk-folder/sdk-build/avs-device-sdk/Integration/AlexaClientSDKConfig.json
     ```
 
 
@@ -205,7 +205,7 @@ Follow these steps to setup `AlexaClientSDKConfig.json` using `genConfig.sh`:
         ```
     * **{{path to database}}**: Specifies where the databases will be located. Choose any folder you want.
     * **{{path to source folder}}**: Specifies the root directory where the avs-device-sdk source code is located.
-    * **{{path to source}}**: Specifies where the source folder is, which contains the **Integration/AlexaClientSDKConfig.json** file.
+    * **{{path to build}}**: Specifies where the build folder is, which contains the **Integration/AlexaClientSDKConfig.json** file.
 
 3. Once AlexaClientSDKConfig.json generates, you must add a gstreamer object to it. Open AlexaClientSDKConfig.json and paste the gstreamer object at the top of the file.  
    
