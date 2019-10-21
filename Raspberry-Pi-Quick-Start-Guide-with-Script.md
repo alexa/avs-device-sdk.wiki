@@ -21,9 +21,9 @@ If your Raspberry Pi is not running Raspbian Stretch With Desktop use [these ins
 
 ## Get started  
 
-1. Copy and paste the following command into your terminal window and hit return to upgrade apt-get:
+1. Copy and paste the following command into your terminal window and hit return to update apt-get:
    ```sh
-   sudo apt-get upgrade
+   sudo apt-get update
    ```  
 
 2. Download the installation and configuration scripts. Copy and paste the following into your terminal and hit return:
