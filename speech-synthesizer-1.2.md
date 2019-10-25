@@ -200,20 +200,11 @@ Content-ID: {{Audio Item CID}}
   </tr>
   <tr>
  <td>playBehavior</td>
-    <td>Specifies the desired playback behavior when device receives multiple Play directives. Accepted values: <code>REPLACE_ALL</code>, <code>ENQUEUE</code> and <code>REPLACE_ENQUEUED</code>. When your client receives a ``Speak.playBehavior`` directive with any of the following values:
+    <td>Specifies the desired playback behavior when device receives multiple Play directives. Accepted values: <code>REPLACE_ALL</code>, <code>ENQUEUE</code> and <code>REPLACE_ENQUEUED</code>. When your client receives <code>Speak.playBehavior</code> directive with any of the following values:
 
-  <ul>
-      
-    <li> <code>REPLACE_ALL</code>: You must send a <code>SpeechInterrupted</code> event. The context <code>playerActivity </code> should transition to <code>INTERRUPTED</code>.  The existing `speak` directives queue is removed and the new <code>Speak</code> directive is enqueued. Any playing TTS should immediately stop. You should start playing the new audio from the new Speak directive and replace the current and enqueued directives.</li>
-    <li>  <code>ENQUEUE</code>: The new Speak directive is played after all previously submitted and enqueued speech directives have rendered.</li>
-    <li>  <code>REPLACE_ENQUEUED</code>: Replace all directives in the queue. This does not impact the currently playing directive.</li>
-    </ul>
-
-
-
-</td>
-
-
+- <code>REPLACE_ALL</code>: You must send a <code>SpeechInterrupted</code> event. The context <code>playerActivity</code> should transition to <code>INTERRUPTED</code>.  The existing `speak` directives queue is removed and the new <code>Speak</code> directive is enqueued. Any playing TTS should immediately stop. You should start playing the new audio from the new Speak directive and replace the current and enqueued directives.
+- <code>ENQUEUE</code>: The new Speak directive is played after all previously submitted and enqueued speech directives have rendered.
+- <code>REPLACE_ENQUEUED</code>: Replace all directives in the queue. This does not impact the currently playing directive. </td>
 
     <td>string</td>
 
@@ -332,7 +323,7 @@ The `SpeechFinished` event must be sent after your client processes a `Speak` di
 ## SpeechInterrupted Event
 
 When Alexa is speaking and a user barges-in and makes a voice request, two actions should occur.
-1.`SpeechSynthesizer.Speak` should transition to an `INTERRUPTED` state
+1. `SpeechSynthesizer.Speak` should transition to an `INTERRUPTED` state
 2. The `SpeechInterrupted` event should be sent to Alexa.
 
 Interrupted events occur through use of voice, physical tap-to-talk or a `Speak` directive with a `REPLACE_ALL` `playBehavior`. This state is temporary until the next `Speak` directive starts.
