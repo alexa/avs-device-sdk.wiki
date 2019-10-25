@@ -114,6 +114,7 @@ This directive is sent to your client as a multipart message: one part a JSON-fo
 **New in v1.2**
 
 ``playBehavior`` specifies the desired playback behavior when the product receives multiple `Speak` directives.
+
 *NOTE*: In previous versions of SpeechSynthesizer, `ENQUEUE` is the default behaviour.
 
 **Sample Message**
@@ -199,9 +200,11 @@ Content-ID: {{Audio Item CID}}
     <td>Specifies the desired playback behavior when device receives multiple Play directives. Accepted values: <code>REPLACE_ALL</code>, <code>ENQUEUE</code> and <code>REPLACE_ENQUEUED</code>.
 
   <ul>
-    <li> <code>REPLACE_ALL</code>: Any playing TTS should be immediately cut off, and you should immediately start playback of the TTS returned with the `Speak` directive.</li>
-    <li>  <code>ENQUEUE</code>: Adds the `Speak` directive to the end of the current queue.</li>
-    <li>  <code>REPLACE_ENQUEUED</code>: Replace all binary audio attachments in the queue. This does not impact the currently playing binary audio attachment.</li>
+      When your client receives a ``Speak.playBehavior`` directive with any of the following values:
+
+    <li> <code>REPLACE_ALL</code>: You must send a ``SpeechInterrupted`` event. The context `playerActivity` should transition to `INTERRUPTED`.  The existing `speak` directives queue is removed and the new `Speak` directive is enqueued. Any playing TTS should immediately stop. You should start playing the new audio from the new Speak directive and replace the current and enqueued directives.</li>
+    <li>  <code>ENQUEUE</code>: The new Speak directive is played after all previously submitted and enqueued speech directives have rendered.</li>
+    <li>  <code>REPLACE_ENQUEUED</code>: Replace all directives in the queue. This does not impact the currently playing directive.</li>
     </ul>
 
 
