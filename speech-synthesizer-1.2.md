@@ -113,9 +113,8 @@ This directive is sent to your client as a multipart message: one part a JSON-fo
 
 **New in v1.2**
 
-*NOTE*: In previous versions of SpeechSynthesizer, `ENQUEUE` is the default behaviour.
-
 ``playBehavior`` specifies the desired playback behavior when the product receives multiple `Speak` directives.
+*NOTE*: In previous versions of SpeechSynthesizer, `ENQUEUE` is the default behaviour.
 
 **Sample Message**
 
