@@ -19,10 +19,7 @@ SpeechSynthesizer has the following states:
 
 - **PLAYING:** When Alexa speaks, SpeechSynthesizer is in the `PLAYING` state. SpeechSynthesizer transitions to the `FINISHED` state when speech playback completes.
 - **FINISHED:** When Alexa finishes speaking, SpeechSynthesizer transitions to the `FINISHED` state with a `SpeechFinished` event.
-- **INTERRUPTED:** When Alexa speaks, but is interrupted, SpeechSynthes
-
-
-izer transitions to the `INTERRUPTED` state. Interrupted events occur through use of voice, physical tap-to-talk or a `Speak` directive with a `REPLACE_ALL` `playBehavior`. This state is temporary until the next `Speak` directive starts.  
+- **INTERRUPTED:** When Alexa speaks, but is interrupted, SpeechSynthesizer transitions to the `INTERRUPTED` state. Interrupted events occur through use of voice, physical tap-to-talk or a `Speak` directive with a `REPLACE_ALL` `playBehavior`. This state is temporary until the next `Speak` directive starts.  
 
 ## Capabilities API  
 
