@@ -1,4 +1,4 @@
-# Speech Synthesizer 1.2
+# SpeechSynthesizer 1.2
 
 ***
 
