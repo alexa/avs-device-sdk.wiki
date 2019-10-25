@@ -200,13 +200,13 @@ Content-ID: {{Audio Item CID}}
     <td>string</td>
   </tr>
   <tr>
-    <td>playBehavior</td>
+    <td>Token</td>
     <td>An opaque token that represents the current text-to-speech (TTS) object.</td>
     <td>string</td>
   </tr>
-      <tr>
- <td>token</td>
-    <td>An opaque token that represents the current text-to-speech (TTS) object.</td>
+  <tr>
+ <td>playBehavior</td>
+    <td>Specifies the desired playback behavior when device receives multiple Play directives. Accepted values: <code>REPLACE_ALL</code>, <code>ENQUEUE</code> and <code>REPLACE_ENQUEUED</code>.</td>
     <td>string</td>
 
 </tr>
@@ -375,7 +375,6 @@ Interrupted events occur through use of voice, physical tap-to-talk or a `Speak`
   <tr>
     <td>playBehavior</td>
     <td>Specifies the desired playback behavior when device receives multiple Play directives. Accepted values: <code>REPLACE_ALL</code>, 
-    <td>Specifies the desired playback behavior when device receives multiple Play directives. Accepted values: <code>REPLACE_ALL</code></td>
     <td>string</td>
   </tr>
 
