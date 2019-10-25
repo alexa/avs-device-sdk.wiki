@@ -206,7 +206,20 @@ Content-ID: {{Audio Item CID}}
   </tr>
   <tr>
  <td>playBehavior</td>
-    <td>Specifies the desired playback behavior when device receives multiple Play directives. Accepted values: <code>REPLACE_ALL</code>, <code>ENQUEUE</code> and <code>REPLACE_ENQUEUED</code>.</td>
+    <td>Specifies the desired playback behavior when device receives multiple Play directives. Accepted values: <code>REPLACE_ALL</code>, <code>ENQUEUE</code> and <code>REPLACE_ENQUEUED</code>.
+
+  <ul>
+    <li> <code>REPLACE_ALL</code>: Any playing TTS should be immediately cut off, and you should immediately start playback of the TTS returned with the `Speak` directive.</li>
+    <li>  <code>ENQUEUE</code>: Adds the `Speak` directive to the end of the current queue.</li>
+    <li>  <code>REPLACE_ENQUEUED</code>: Replace all binary audio attachments in the queue. This does not impact the currently playing binary audio attachment.</li>
+    </ul>
+
+
+
+</td>
+
+
+
     <td>string</td>
 
 </tr>
