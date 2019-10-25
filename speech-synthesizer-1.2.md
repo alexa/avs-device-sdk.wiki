@@ -200,24 +200,16 @@ Content-ID: {{Audio Item CID}}
     <td>string</td>
   </tr>
   <tr>
-    <td>token</td>
+    <td>playBehavior</td>
     <td>An opaque token that represents the current text-to-speech (TTS) object.</td>
     <td>string</td>
   </tr>
-  <tr>
-    <td>playBehavior</td>
-    <td>Specifies the desired playback behavior when device receives multiple Play directives. Accepted values: <code>REPLACE_ALL</code>, <code>ENQUEUE</code> and <code>REPLACE_ENQUEUED</code>.
-    <ul>
-    <li> <code>REPLACE_ALL</code>: Any playing TTS should be immediately cut off, and you should immediately start playback of the TTS returned with the <code>Speak </code> directive.</li>
-    <li>  <code>ENQUEUE</code>: Adds the <code>Speak</code> directive to the end of the current queue.</li>
-    <li>  <code>REPLACE_ENQUEUED</code>: Replace all binary audio attachments in the queue. This does not impact the currently playing binary audio attachment.</li>
-    </ul>
-
-    </td>
-<tr>
+      <tr>
+ <td>token</td>
+    <td>An opaque token that represents the current text-to-speech (TTS) object.</td>
     <td>string</td>
-  </tr>
 
+</tr>
   </tbody>
 </table>
 
@@ -381,8 +373,9 @@ Interrupted events occur through use of voice, physical tap-to-talk or a `Speak`
     <th><strong>Type</strong></th>
   </tr> </thead> <tbody>
   <tr>
-    <td>token</td>
-    <td>The opaque token provided by the <code>Speak</code> directive.</td>
+    <td>playBehavior</td>
+    <td>Specifies the desired playback behavior when device receives multiple Play directives. Accepted values: <code>REPLACE_ALL</code>, 
+    <td>Specifies the desired playback behavior when device receives multiple Play directives. Accepted values: <code>REPLACE_ALL</code></td>
     <td>string</td>
   </tr>
 
