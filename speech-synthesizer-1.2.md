@@ -117,15 +117,6 @@ This directive is sent to your client as a multipart message: one part a JSON-fo
 
 ``playBehavior`` specifies the desired playback behavior when the product receives multiple `Speak` directives.
 
-- **REPLACE_ALL:** When your client receives a ``Speak.playBehavior`` directive with a value of `REPLACE_ALL`:
-  - You must send a ``SpeechInterrupted`` event
-  - The context `playerActivity` should transition to `INTERRUPTED`.
-  - The existing `speak` directives queue is removed and the new `Speak` directive is enqueued.
-  - Any playing TTS should immediately stop. You should start playing the new audio from the new Speak directive and replace the current and enqueued directives.
-
-- **ENQUEUE:** The new Speak directive is played after all previously submitted and enqueued speech directives have rendered.
-- **REPLACE_ENQUEUED:** Replace all directives in the queue. This does not impact the currently playing directive.
-
 **Sample Message**
 
 <pre>
