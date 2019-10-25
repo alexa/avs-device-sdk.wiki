@@ -2,7 +2,7 @@
 
 ***
 
-**NOTE:** This page references SpeechSynthesizer v.1.2 for use in the AVS SDK 1.16. See the developer portal for information on [SpeechSynthesizer 1.0](https://developer.amazon.com/docs/alexa-voice-service/speechsynthesizer.html).
+**NOTE:** This page references SpeechSynthesizer Interface v.1.2 for use in the AVS SDK 1.16. See the developer portal for information on [SpeechSynthesizer 1.0](https://developer.amazon.com/docs/alexa-voice-service/speechsynthesizer.html).
 
 ***
 
