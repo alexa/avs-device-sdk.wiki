@@ -173,7 +173,7 @@ Content-ID: {{Audio Item CID}}
   </tr>
   <tr>
     <td>dialogRequestId</td>
-    <td>A unique ID used to correlate directives sent in response to a specific <a href="https://developer.amazon.com/public/solutions/alexa/alexa-voice-service/reference/speechrecognizer#recognize"><code>Recognize</code></a> event.</td>
+    <td>A unique ID used to correlate directives sent in response to a specific <code>Recognize</code> event.</td>
     <td>string</td>
   </tr> </tbody>
 </table>
@@ -190,7 +190,7 @@ Content-ID: {{Audio Item CID}}
   <tr>
     <td>url</td>
     <td>A unique identifier for audio content. The URL always follows the prefix <code>cid:</code>.
-    <br /><strong>Example:</strong> <code>{% raw %}cid:{{STRING}}{% endraw %}</code></td>
+    <br /><strong>Example:</strong> <code>cid:{{STRING}}</code></td>
     <td>string</td>
   </tr>
   <tr>
@@ -214,6 +214,7 @@ Content-ID: {{Audio Item CID}}
     </ul>
 
     </td>
+<tr>
     <td>string</td>
   </tr>
 
