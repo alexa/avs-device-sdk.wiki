@@ -60,16 +60,16 @@ These instructions will get you up and running on a machine running **Ubuntu Lin
 
     ```shell
     cd $HOME/my_project/third-party
-    wget http://curl.haxx.se/download/curl-7.54.0.tar.bz2
-    tar -xvjf curl-7.54.0.tar.bz2
+    sudo apt-get -y install build-essential nghttp2 libnghttp2-dev libssl-dev
+    wget https://curl.haxx.se/download/curl-7.63.0.tar.gz
+    tar xzf curl-7.63.0.tar.gz
+   
+    cd curl-7.63.0
+    ./configure --with-nghttp2 --prefix=/usr/local --with-ssl
+    
+    make && sudo make install
+    sudo ldconfig
 
-    cd curl-7.54.0
-    ./configure --with-nghttp2=/usr/local --with-ssl
-
-    make
-    sudo make install
-
-    sudo ldconfig     
     ```
 
     **Verify curl**:
