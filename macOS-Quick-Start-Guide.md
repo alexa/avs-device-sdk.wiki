@@ -90,7 +90,7 @@ xcode-select --version
 8. Update the [libffi](http://sourceware.org/libffi/) package configuration path to the path that you just obtained:
 
     ```
-    export PKG_CONFIG_PATH="/usr/local/opt/libffi/lib/pkgconfig:/_path-to-openssl_/lib/pkgconfig:$PKG_CONFIG_PATH
+    export PKG_CONFIG_PATH="/usr/local/opt/libffi/lib/pkgconfig:/_path-to-openssl_/lib/pkgconfig:$PKG_CONFIG_PATH"
     ```
 
 ## Build the sample app
