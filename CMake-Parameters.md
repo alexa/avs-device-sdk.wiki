@@ -1,6 +1,6 @@
 # CMake Parameters
 
-[CMake](https://cmake.org/) is a build s a build tool that can manage your application's dependencies and create native makefiles suitable for the platform you're building on. It's an easy way to create and build projects using the AVS Device SDK for C++.
+[CMake](https://cmake.org/) is a build tool that can manage your application's dependencies and create native makefiles suitable for the platform you're building on. It's an easy way to create and build projects using the AVS Device SDK for C++.
 
 You can use the CMake variables and options listed on this page to customize how your SDK builds.
 
