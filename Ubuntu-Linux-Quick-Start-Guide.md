@@ -35,10 +35,11 @@ These instructions will get you up and running on a machine running **Ubuntu Lin
 
     ```shell
     cd $HOME
-    sudo apt-get install -y git gcc cmake openssl clang-format libgstreamer1.0-dev \
-    libgstreamer-plugins-base1.0-dev gstreamer1.0-plugins-good \
-    libgstreamer-plugins-good1.0-dev libgstreamer-plugins-bad1.0-dev \
-    gstreamer1.0-libav pulseaudio doxygen libsqlite3-dev repo libasound2-dev
+   sudo apt-get install -y git gcc cmake openssl clang-format libgstreamer1.0-0 \ 
+   gstreamer1.0-plugins-base gstreamer1.0-plugins-good \
+   gstreamer1.0-plugins-bad gstreamer1.0-plugins-ugly \
+   gstreamer1.0-libav gstreamer1.0-doc gstreamer1.0-tools \ 
+   pulseaudio doxygen libsqlite3-dev repo libasound2-dev \
     ```
 
      **IMPORTANT**: Make sure that command ran successfully, and that no errors were thrown. If for any reason the install command fails, run brew install for each dependency individually.  
