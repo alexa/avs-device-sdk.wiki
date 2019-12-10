@@ -1,6 +1,8 @@
-## How to build libcurl with nghttp2 for macOS
+# NOTE
 
-Building for macOS requires some additional setup. Specifically, you need to ensure that you are running the latest version of cURL and that cURL is linked to nghttp2 (the default installation does not).
+This Alexa Voice Service (AVS) Device SDK documentation has moved to the [Amazon developer portal](https://developer.amazon.com/docs/avs-device-sdk/overview.html). 
+
+## How to build libcurl with nghttp2 for macOS
 
 To recompile cURL, follow these instructions:
 
