@@ -1,50 +1,44 @@
+### What is the Alexa Voice Service (AVS)?
 
-## What is the Alexa Voice Service (AVS)?
+The Alexa Voice Service (AVS) enables developers to integrate Alexa directly into their products, bringing the convenience of voice control to any connected device. AVS provides developers with access to a suite of resources to build Alexa-enabled products, including APIs, hardware development kits, software development kits, and documentation.
+a
+[Learn more »](https://developer.amazon.com/alexa-voice-service)
 
-The Alexa Voice Service (AVS) enables developers to integrate Alexa directly into their products, bringing the convenience of voice control to any connected device. AVS provides developers with a full suite of resources to quickly and easily build Alexa-enabled products, including APIs, hardware development kits, software development kits, and documentation.
+### What is the AVS Device SDK
 
-[Learn more >>](https://developer.amazon.com/alexa-voice-service)  
+The Alexa Voice Service (AVS) Device SDK provides you with a set of C ++ libraries to build an Alexa Built-in product, meaning your device has direct access to cloud-based Alexa capabilities to receive voice responses instantly. Your device can be almost anything – a smartwatch, a speaker, headphones – the choice is yours.
 
-## Overview of the AVS device SDK
+[Learn more »](https://developer.amazon.com/docs/avs-device-sdk/overview.html)
 
-The AVS Device SDK for C++ provides a C++ (11 or later) interface for the Alexa Voice Service (AVS) that allows developers to add intelligent voice control to connected products. It is modular and abstracted, providing components to handle discrete functionality such as speech capture, audio processing, and communications, with each component exposing APIs that you can use and customize for your integration. It also includes a sample app, which demonstrates interactions with the Alexa Voice Service (AVS).
+### Release Notes and Known Issues
 
-## Authorization
+Feature enhancements, updates, and resolved issues from all releases are available on the [Amazon developer portal](https://developer.amazon.com/docs/avs-device-sdk/release-notes.html).
 
-The AVS Device SDK for C++ relies on Login With Amazon (LWA) to authorize your client to use AVS. The [SDK authorization guide](https://github.com/alexa/avs-device-sdk/wiki/Authorizing-AVS-Device-SDK-Software-with-AVS) provides instructions on how to authorize the sample app with AVS using LWA. Additionally, you'll find authorization instructions in the [quick-start guide](https://github.com/alexa/avs-device-sdk/wiki/All-Quick-Start-Guides) for each platform that is available. For general information about authorization, view the [AVS authorization](https://developer.amazon.com/alexa-voice-service/auth) page.
+### Get Started
 
-## Documentation
+You can set up the SDK on the following platforms:
+* [Ubuntu Linux](https://developer.amazon.com/docs/avs-device-sdk/ubuntu.html)
+* [Raspberry Pi](https://developer.amazon.com/docs/avs-device-sdk/raspberry-pi.html)
+* [macOS](https://developer.amazon.com/docs/avs-device-sdk/mac-os.html)
+* [Windows 64-bit](https://developer.amazon.com/docs/avs-device-sdk/windows-64.html)
+* [Generic Linux](https://developer.amazon.com/docs/avs-device-sdk/linux.html)
+* [Android](https://developer.amazon.com/docs/avs-device-sdk/android.html)
 
-### API Reference
+### SDK Architecture
 
-* [AVS Device SDK API Reference](https://alexa.github.io/avs-device-sdk/)  
+The SDK is modular and abstract. It provides [separate components](https://developer.amazon.com/docs/avs-device-sdk/overview.html#sdk-architecture) to handle necessary Alexa functionality including processing audio, maintaining persistent connections, and managing Alexa interactions. Each component exposes [Alexa APIs](https://developer.amazon.com/docs/alexa-voice-service/api-overview.html) to customize your device integrations as needed. The SDK also includes a Sample App, so you can  test interactions before integration.
 
-### Quick-start guides
+[Learn more »](https://developer.amazon.com/docs/avs-device-sdk/overview.html#sdk-architecture)
 
-Developer quick-start guides are available for these platforms:
+### API References
 
-* [Android](https://github.com/alexa/avs-device-sdk/wiki/Android-Quick-Start-Guide)
-* [Cross-compile for iOS](https://github.com/alexa/avs-device-sdk/wiki/How-to-cross-compile-the-AVS-Device-SDK-for-iOS)
-* [macOS](https://github.com/alexa/avs-device-sdk/wiki/macOS-Quick-Start-Guide)
-* [Raspberry Pi](https://github.com/alexa/avs-device-sdk/wiki/Raspberry-Pi-Quick-Start-Guide-with-Script)   
-* [Ubuntu Linux](https://github.com/alexa/avs-device-sdk/wiki/Ubuntu-Linux-Quick-Start-Guide)
-* [Windows 64-bit](https://github.com/alexa/avs-device-sdk/wiki/Windows-Quick-Start-Guide-with-Script)
+View the [C++ API References](https://alexa.github.io/avs-device-sdk/) for detailed information about implementation.
 
-### Other Guides + Optimizations
+### Security Best Practices and Important Considerations
 
-Additional guides are available to help you configure the SDK.
+All Alexa products should adopt the [Security Best Practices for Alexa](https://developer.amazon.com/docs/alexa-voice-service/security-best-practices.html).
 
-* [Authorizing AVS Device SDK Software with AVS](https://github.com/alexa/avs-device-sdk/wiki/Authorizing-AVS-Device-SDK-Software-with-AVS)
-* [Build libcurl with mbed TLS and nghttp2](https://github.com/alexa/alexa-client-sdk/wiki/Build-libcurl-with-mbed-TLS-and-nghttp2)
-* [Build libcurl with nghttp2 for macOS](https://github.com/alexa/alexa-client-sdk/wiki/How-to-build-libcurl-with-nghttp2-for-macos)
-* [Optimize libcurl for Size](https://github.com/alexa/alexa-client-sdk/wiki/Optimize-libcurl)   
-* [Runtime Configuration for CA Certificates](https://github.com/alexa/avs-device-sdk/wiki/Runtime-Configuration-for-CA-Certificates)
-* [Updating the SDK](https://github.com/alexa/avs-device-sdk/wiki/Updating-the-SDK)
+When building Alexa with the SDK, you should also adhere to the [following security principles](https://developer.amazon.com/docs/avs-device-sdk/overview.html#security-best-practices).
 
-## Hardware development kits
-
-You can prototype with [AVS development kits](https://developer.amazon.com/alexa-voice-service/dev-kits).
-
-## Support  
-
-Before opening a new issue, please follow the instructions provided in the [Issue Reporting Guide](https://github.com/alexa/avs-device-sdk/wiki/Issue-Reporting-Guide).   
+### Support
+Before opening a new issue, complete the integration and unit tests provided in [Troubleshooting](https://developer.amazon.com/docs/avs-device-sdk/troubleshooting.html).
