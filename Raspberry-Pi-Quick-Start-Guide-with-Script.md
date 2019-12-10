@@ -2,4 +2,4 @@
 
 This Alexa Voice Service (AVS) Device SDK documentation has moved to the [Amazon developer portal](https://developer.amazon.com/docs/avs-device-sdk/overview.html). 
 
->> View the new [Raspberry Pi Quick Start Guide with Script](https://developer.amazon.com/docs/avs-device-sdk/register-a-product.html) page.
+>> View the new [Raspberry Pi Quick Start Guide with Script](https://developer.amazon.com/docs/alexa-voice-service/register-a-product.html) page.
