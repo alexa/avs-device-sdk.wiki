@@ -1,7 +1,6 @@
 ### What is the Alexa Voice Service (AVS)?
 
 The Alexa Voice Service (AVS) enables developers to integrate Alexa directly into their products, bringing the convenience of voice control to any connected device. AVS provides developers with access to a suite of resources to build Alexa-enabled products, including APIs, hardware development kits, software development kits, and documentation.
-a
 [Learn more »](https://developer.amazon.com/alexa-voice-service)
 
 ### What is the AVS Device SDK
