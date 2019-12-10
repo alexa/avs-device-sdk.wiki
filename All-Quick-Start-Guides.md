@@ -1,13 +1,13 @@
-## [For Android](https://github.com/alexa/avs-device-sdk/wiki/Android-Quick-Start-Guide)
+## [For Android](https://developer.amazon.com/docs/avs-device-sdk/android.html)
 
-## [Cross-compile for iOS](https://github.com/alexa/avs-device-sdk/wiki/How-to-cross-compile-the-AVS-Device-SDK-for-iOS)
+## [Cross-compile for iOS](https://developer.amazon.com/docs/avs-device-sdk/ios.html)
 
-## [Generic Linux](https://github.com/alexa/avs-device-sdk/wiki/Linux-Reference-Guide)
+## [Generic Linux](https://developer.amazon.com/docs/avs-device-sdk/android.html)
 
-## [For macOS](https://github.com/alexa/avs-device-sdk/wiki/macOS-Quick-Start-Guide)
+## [For macOS](https://developer.amazon.com/docs/avs-device-sdk/mac-os.html)
 
-## [For Raspberry Pi](https://github.com/alexa/avs-device-sdk/wiki/Raspberry-Pi-Quick-Start-Guide-with-Script)
+## [For Raspberry Pi](https://developer.amazon.com/docs/avs-device-sdk/raspberry-pi.html)
 
-## [For Ubuntu Linux](https://github.com/alexa/avs-device-sdk/wiki/Ubuntu-Linux-Quick-Start-Guide)
+## [For Ubuntu Linux](https://developer.amazon.com/docs/avs-device-sdk/ubuntu.html)
 
-## [For Windows 64-bit](https://github.com/alexa/avs-device-sdk/wiki/Windows-Quick-Start-Guide-with-Script)
+## [For Windows 64-bit](https://developer.amazon.com/docs/avs-device-sdk/windows-64.html)
