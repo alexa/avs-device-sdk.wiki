@@ -2,4 +2,4 @@
 
 This Alexa Voice Service (AVS) Device SDK documentation has moved to the [Amazon developer portal](https://developer.amazon.com/docs/avs-device-sdk/overview.html). 
 
->> View the new [Linux Reference Guide](https://developer.amazon.com/docs/avs-device-sdk/linux.html).
+>> View the new [Linux Reference Guide](https://developer.amazon.com/docs/alexa/avs-device-sdk/linux.html).
