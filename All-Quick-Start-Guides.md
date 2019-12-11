@@ -1,6 +1,6 @@
 ## [For Android](https://developer.amazon.com/docs/alexa/avs-device-sdk/android.html)
 
-## [Cross-compile for iOS](https://developer.amazon.com/alexa/docs/avs-device-sdk/ios.html)
+## [Cross-compile for iOS](https://developer.amazon.com/docs/alexa/avs-device-sdk/ios.html)
 
 ## [Generic Linux](https://developer.amazon.com/docs/alexa/avs-device-sdk/android.html)
 
