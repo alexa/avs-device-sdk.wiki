@@ -8,7 +8,7 @@ The Alexa Voice Service (AVS) enables developers to integrate Alexa directly int
 
 The Alexa Voice Service (AVS) Device SDK provides you with a set of C ++ libraries to build an Alexa Built-in product, meaning your device has direct access to cloud-based Alexa capabilities to receive voice responses instantly. Your device can be almost anything – a smartwatch, a speaker, headphones – the choice is yours.
 
-[Learn more »](https://developer.amazon.com/docs/avs-device-sdk/overview.html)
+[Learn more »](https://developer.amazon.com/docs/alexa/avs-device-sdk/overview.html)
 
 ### Release Notes and Known Issues
 
